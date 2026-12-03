@@ -370,7 +370,7 @@ If there are known test failures, list all accepted TCK challenges where the cor
 **_NOTE:_** A product may submit a certification request with known test failures only if all of the following conditions are met:
 
 - The failures are covered by corresponding TCK challenges.
-- The TCK challenges have been accepted.
+- The TCK challenges have been accepted (see [Challenge Resolution](#_challenge_resolution)).
 - A service release that excludes or fixes the affected tests is not yet available.
 
 ### Additional Specification Certification Requirements {#_additional_specification_certification_requirements}
