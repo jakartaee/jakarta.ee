@@ -22,8 +22,8 @@ years:
 - year: 2026
   conferences:
 
-  - name: Eclipse IDE Meetup
-    url: 
+  - name: Eclipse Java & IDE Meetup
+    url: https://eclipse.idloom.events/eclipse-idejava-meetup-india-2026
     location: Bangalore 🇮🇳 
     date: Dec 8
 
@@ -41,6 +41,7 @@ years:
     url: https://www.meetup.com/brisjvm/events/316992106/
     location: Brisbane 🇦🇺
     date: Nov 23
+    blog: https://www.agilejava.eu/2026/11/28/brisbane-jug-2026/
 
   - name: ChurConf at Community over Code
     url: https://au.churconf.com
