@@ -14,11 +14,6 @@ years:
     location: Rust 🇩🇪
     date: Mar 2-4
 
-  - name: Jfokus
-    url: https://jfokus.se
-    location: Stockholm 🇸🇪
-    date: Feb 8-10
-
 - year: 2026
   conferences:
 
@@ -31,6 +26,7 @@ years:
     url: https://javafest.org/#
     location: Bangalore 🇮🇳 
     date: Dec 5
+    blog: https://www.agilejava.eu/2026/12/14/javaifest-2026/
   
   - name: JakartaOne Livestream
     url: https://jakartaone.jakarta.ee/jakartaone-livestream-2026/
