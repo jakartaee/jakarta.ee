@@ -12,12 +12,12 @@ date: 2020-02-19T15:00:25-08:00
 * Kenji Kazumura - 富士通、Takahiro Nagao - 代理
 * Emily Jiang - IBM、Tom Watson - 代理
 * Dmitry Kornilov - Oracle、Robert Patrick - 代理
-* Andrew Pielage (**委員長**) - Payara
-* David Blevins - Tomitribe、Jean-Louis Monterio - 代理
+* Andrew Pielage (**委員長**) - Payara (Azul)
+* David Blevins - Tomitribe、Jean-Louis Monteiro、Cesar Hernandez - 代理
 * Ivar Grimstad - PMC代表
-* Arjan Tijms - Omnifish OU - 選出されたParticipantメンバー代表
-* Werner Keil - 選出されたCommitterメンバー代表
-* Jun Qian - Primeton Information Technologies - 選出されたEnterpriseメンバー代表
+* Vacant - 選出されたParticipantメンバー代表
+* Nathan Rauh - 選出されたCommitterメンバー代表
 * Zhai Luchao - Shandong Cvicse Middleware Co. - 選出されたEnterpriseメンバー代表
+* Vacant - 選出されたEnterpriseメンバー代表
 
 {{< meeting-minutes-single "specification_committee" >}}

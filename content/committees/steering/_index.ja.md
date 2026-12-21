@@ -11,12 +11,11 @@ date: 2020-01-05T15:50:25-04:00
 
 * Dmitry Kornilov - Oracle、Robert Patrick - 代理
 * Kenji Kazumura - 富士通、Takahiro Nagao - 代理
-* Alasdair Nottingham - IBM、Emily Jiang - 代理
-* Dominika Tasarz - Payara、Steve Butler - 代理
+* Alasdair Nottingham - IBM
+* Dominika Tasarz - Azul / Payara、Steve Butler - 代理
 * David Blevins - Tomitribe、Cesar Hernandez - 代理
-* Ondro Mihaly - Omnifish OU - 選出されたParticipantメンバー代表
-* Vacant - 選出されたCommitterメンバー代表
-* Dr. Jun Qian - Primeton - 選出されたEnterpriseメンバー代表
+* Ondro Mihalyi - Omnifish OU - 選出されたParticipantメンバー代表
+* Emily Jiang - 選出されたCommitterメンバー代表
 * Zhao Xin - Shandong Cvicse Middleware Co - 選出されたEnterpriseメンバー代表
 
 {{< meeting-minutes-single "steering_committee" >}}
