@@ -1,4 +1,4 @@
-# 
+#
 # Sample output to create a set with a compatible product
 # sets:
 #  - title: Jakarta EE 8 Full Platform Compatible Products
@@ -17,6 +17,27 @@ sets:
     - title: Jakarta EE 11 Platform
       release: "release/11"
       items:
+        - name: Apusic Application Server
+          vendor: Kingdee Apusic cloud computing Co., Ltd.
+          image: '/images/compatible_products/apusic-logo.svg'
+          image_width: 195
+          download: 'https://www.apusic.com/list-117.html'
+          versions:
+            - version: '10'
+              compatibility: 'https://www.apusic.com/list-539.html'
+              download_url: 'https://www.apusic.com/list-117.html'
+        - name: BES Application Server
+          vendor: Beijing Baolande Software Corporation
+          image: '/images/compatible_products/bes-application-server-11.svg'
+          image_width: 100
+          download: 'https://www.bessystem.com/product/0ad9b8c4d6af462b8d15723a5f25a87d/info?p=101#page-2'
+          versions:
+            - version: v11.0
+              compatibility: https://www.bessystem.com/certifications/jakartaee/platform11.0/11.0-TCKResults.html
+              download_url: https://www.bessystem.com/
+            - version: 'v9.5'
+              compatibility: 'https://www.bessystem.com/certifications/jakartaee/platform11.0/9.5-TCKResults.html'
+              download_url: 'https://www.bessystem.com/product/0ad9b8c4d6af462b8d15723a5f25a87d/info?p=101#page-2'
         - name: Eclipse GlassFish
           vendor: Eclipse Foundation
           image: '/images/compatible_products/glassfish_logo.svg'
@@ -29,6 +50,99 @@ sets:
             - version: 8.0.0-JDK17-M12
               compatibility: 'https://glassfish.org/certifications/jakarta-platform/11/TCK-Results-8.0.0-M12'
               download_url: 'https://download.eclipse.org/ee4j/glassfish/glassfish-8.0.0-JDK17-M12.zip'
+        - name: FUJITSU Software Enterprise Application Platform
+          vendor: Fujitsu Limited
+          image: '/images/compatible_products/fujitsu_eap.svg'
+          image_width: 195
+          download: 'https://global.fujitsu/ja-JP/offering/applatform'
+          versions:
+            - version: 2.1.0
+              compatibility: 'https://docs.fujitsu/documents/002474/eap210-ee11platform-tck-results.pdf'
+              download_url: 'https://global.fujitsu/ja-JP/offering/applatform'
+        - name: IBM WebSphere Liberty
+          vendor: IBM Corporation
+          image: '/images/compatible_products/ibm-websphere-liberty-logo.svg'
+          image_width: 120
+          download: 'https://www.ibm.com/support/pages/node/6250961#asset/runtimes-wlp-javaee8'
+          versions:
+            - version: 26.0.0.5, Java 21
+              compatibility: 'https://www.ibm.com/support/pages/ibm-websphere-liberty-26005-jakarta-ee-platform-11-using-java-21-certification-summary'
+              download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/websphere/wasdev/downloads/wlp/26.0.0.5/wlp-jakartaee11-26.0.0.5.zip'
+            - version: 26.0.0.5, Java 17
+              compatibility: 'https://www.ibm.com/support/pages/ibm-websphere-liberty-26005-jakarta-ee-platform-11-using-java-17-certification-summary'
+              download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/websphere/wasdev/downloads/wlp/26.0.0.5/wlp-jakartaee11-26.0.0.5.zip'
+        - name: JEUS
+          vendor: TmaxSoft Co., Ltd
+          image: '/images/compatible_products/jeus-logo.svg'
+          image_width: 110
+          download: 'https://www.tmaxsoft.com/en/solution/view?solutionSeq=27'
+          versions:
+            - version: 11
+              compatibility: 'https://www.tmaxsoft.com/upload/doc/JEUS11_JakartaEE11_Certification_Summary.html'
+              download_url: 'https://www.tmaxsoft.com/en/solution/view?solutionSeq=27'
+        - name: Open Liberty
+          vendor: IBM Corporation
+          image: '/images/compatible_products/ibm-open-liberty-logo.svg'
+          image_width: 160
+          download: 'https://openliberty.io/start/#runtime_betas'
+          versions:
+            - version: 26.0.0.5 Java 21
+              compatibility: 'https://openliberty.io/certifications/jakartaee/11/platform/26.0.0.5-Java21-TCKResults.html'
+              download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/openliberty/runtime/release/26.0.0.5/openliberty-jakartaee11-26.0.0.5.zip'
+            - version: 26.0.0.5 Java 17
+              compatibility: 'https://openliberty.io/certifications/jakartaee/11/platform/26.0.0.5-Java17-TCKResults.html'
+              download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/openliberty/runtime/release/26.0.0.5/openliberty-jakartaee11-26.0.0.5.zip'
+        - name: Azul Payara Community
+          vendor: Azul Systems, Inc
+          image: '/images/compatible_products/azul-payara-community-logo.svg'
+          image_width: 200
+          download: 'https://www.azul.com/downloads/azul-payara-community-edition/'
+          versions:
+            - version: 7.2025.1.Beta1
+              compatibility: 'https://docs.payara.fish/community/docs/Jakarta%20EE%20Certification/7.2025.1.Beta1/7.2025.1.Beta1%20Platform%20TCK%20Results.html'
+              download_url: 'https://www.azul.com/downloads/azul-payara-community-edition/'
+            - version: 7.2026.5
+              compatibility: 'https://docs.azul.com/payara-community/jakarta-ee-certification/7.2026.5/7.2026.5-platform-tck-results.html'
+              download_url: 'https://nexus.payara.fish/repository/payara-community/fish/payara/distributions/payara/7.2026.5/payara-7.2026.5.zip'
+        - name: Azul Payara
+          vendor: Azul Systems, Inc
+          image: '/images/compatible_products/azul-payara-server-logo.svg'
+          image_width: 200
+          download: 'https://www.azul.com/azul-payara-trial/'
+          versions:
+            - version: 7.0.0
+              compatibility: 'https://docs.azul.com/payara/jakarta-ee-certification/7.0.0/7.0.0-platform-tck-results.html'
+              download_url: 'https://www.azul.com/azul-payara-trial/'
+        - name: InforSuite Application Server
+          vendor: Shandong Cvicse Middleware Co.,Ltd.
+          image: '/images/compatible_products/inforsuite_logo.svg'
+          image_width: 195
+          download: 'http://www.inforbus.com/as.html'
+          versions:
+            - version: 10
+              compatibility: 'http://www.inforbus.com/InforsuiteAS/platform-tckresults/FullPlatform11/indexV10.html'
+              download_url: 'http://www.inforbus.com/as.html'
+        - name: TongWeb Application Server
+          vendor: Beijing TongTech Co., Ltd.
+          image: '/images/compatible_products/tongweb.svg'
+          image_width: 180
+          download: 'https://www.tongtech.com/service.html'
+          versions:
+          - version: 8
+            compatibility: 'https://www.tongtech.com/tongweb/tck811.html'
+            download_url: 'https://www.tongtech.com/service.html'
+          - version: 7
+            compatibility: 'https://www.tongtech.com/tongweb/tck711.html'
+            download_url: 'https://www.tongtech.com/service.html'
+        - name: Oracle WebLogic Server
+          vendor: Oracle Corporation
+          image: '/images/compatible_products/oracle_weblogic_server_26.svg'
+          image_width: 150
+          download: 'https://www.oracle.com/middleware/technologies/weblogic-server-downloads.html'
+          versions:
+            - version: '26.1'
+              compatibility: 'https://www.oracle.com/middleware/technologies/jakartaee_report.html'
+              download_url: 'https://www.oracle.com/middleware/technologies/weblogic-server-downloads.html'
 
     - title: Jakarta EE 11 Web Profile
       release: "release/11"
@@ -45,24 +159,87 @@ sets:
             - version: 8.0.0-JDK17-M10
               compatibility: 'https://glassfish.org/certifications/jakarta-web-profile/11/TCK-Results-8.0.0-M10'
               download_url: 'https://download.eclipse.org/ee4j/glassfish/web-8.0.0-JDK17-M10.zip'
-
-    - title: Jakarta EE 11 Core Profile
-      release: "release/11"
-      items: 
+        - name: IBM WebSphere Liberty
+          vendor: IBM Corporation
+          image: '/images/compatible_products/ibm-websphere-liberty-logo.svg'
+          image_width: 120
+          download: 'https://www.ibm.com/support/pages/node/6250961#asset/runtimes-wlp-javaee8'
+          versions:
+            - version: 26.0.0.5, Java 21
+              compatibility: 'https://www.ibm.com/support/pages/ibm-websphere-liberty-26005-jakarta-ee-web-profile-11-using-java-21-certification-summary'
+              download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/websphere/wasdev/downloads/wlp/26.0.0.5/wlp-webProfile11-26.0.0.5.zip'
+            - version: 26.0.0.5, Java 17
+              compatibility: 'https://www.ibm.com/support/pages/ibm-websphere-liberty-26005-jakarta-ee-web-profile-11-using-java-17-certification-summary'
+              download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/websphere/wasdev/downloads/wlp/26.0.0.5/wlp-webProfile11-26.0.0.5.zip'
         - name: Open Liberty
           vendor: IBM Corporation
           image: '/images/compatible_products/ibm-open-liberty-logo.svg'
           image_width: 160
           download: 'https://openliberty.io/start/#runtime_betas'
           versions:
-          - version: 24.0.0.11-beta Java 21
-            compatibility: 'https://openliberty.io/certifications/jakartaee/11/coreprofile/24.0.0.11-beta-Java21-TCKResults.html'
-            download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/openliberty/runtime/beta/24.0.0.11-beta/openliberty-24.0.0.11-beta.zip' 
-          - version: 24.0.0.11-beta, Java 17
-            compatibility: 'https://openliberty.io/certifications/jakartaee/11/coreprofile/24.0.0.11-beta-Java17-TCKResults.html'
-            download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/openliberty/runtime/beta/24.0.0.11-beta/openliberty-24.0.0.11-beta.zip' 
+            - version: 26.0.0.5 Java 21
+              compatibility: 'https://openliberty.io/certifications/jakartaee/11/webprofile/26.0.0.5-Java21-TCKResults.html'
+              download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/openliberty/runtime/release/26.0.0.5/openliberty-webProfile11-26.0.0.5.zip'
+            - version: 26.0.0.5 Java 17
+              compatibility: 'https://openliberty.io/certifications/jakartaee/11/webprofile/26.0.0.5-Java17-TCKResults.html'
+              download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/openliberty/runtime/release/26.0.0.5/openliberty-webProfile11-26.0.0.5.zip'
+        - name: Azul Payara Community
+          vendor: Azul Systems, Inc
+          image: '/images/compatible_products/azul-payara-community-logo.svg'
+          image_width: 200
+          download: 'https://www.azul.com/downloads/azul-payara-community-edition/'
+          versions:
+            - version: 7.2025.1.Beta1, Web Profile
+              compatibility: 'https://docs.payara.fish/community/docs/Jakarta%20EE%20Certification/7.2025.1.Beta1/7.2025.1.Beta1%20(Web%20Profile)%20Web%20TCK%20Results.html'
+              download_url: 'https://www.azul.com/downloads/azul-payara-community-edition/'
+            - version: 7.2026.5, Web Profile
+              compatibility: 'https://docs.azul.com/payara-community/jakarta-ee-certification/7.2026.5/7.2026.5-web-profile-web-tck-results.html'
+              download_url: 'https://nexus.payara.fish/repository/payara-community/fish/payara/distributions/payara-web/7.2026.5/payara-web-7.2026.5.zip'
+        - name: Azul Payara
+          vendor: Azul Systems, Inc
+          image: '/images/compatible_products/azul-payara-server-logo.svg'
+          image_width: 200
+          download: 'https://www.azul.com/azul-payara-trial/'
+          versions:
+            - version: 7.0.0, Web Profile
+              compatibility: 'https://docs.azul.com/payara/jakarta-ee-certification/7.0.0/7.0.0-web-profile-web-tck-results.html'
+              download_url: 'https://www.azul.com/azul-payara-trial/'
+
+    - title: Jakarta EE 11 Core Profile
+      release: "release/11"
+      items:
+        - name: IBM WebSphere Liberty
+          vendor: IBM Corporation
+          image: '/images/compatible_products/ibm-websphere-liberty-logo.svg'
+          image_width: 120
+          download: 'https://www.ibm.com/support/pages/node/6250961#asset/runtimes-wlp-javaee8'
+          versions:
+            - version: 26.0.0.5, Java 21
+              compatibility: 'https://www.ibm.com/support/pages/ibm-websphere-liberty-26005-jakarta-ee-core-profile-11-using-java-21-certification-summary'
+              download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/websphere/wasdev/downloads/wlp/26.0.0.5/wlp-webProfile11-26.0.0.5.zip'
+            - version: 26.0.0.5, Java 17
+              compatibility: 'https://www.ibm.com/support/pages/ibm-websphere-liberty-26005-jakarta-ee-core-profile-11-using-java-17-certification-summary'
+              download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/websphere/wasdev/downloads/wlp/26.0.0.5/wlp-webProfile11-26.0.0.5.zip'
+        - name: Open Liberty
+          vendor: IBM Corporation
+          image: '/images/compatible_products/ibm-open-liberty-logo.svg'
+          image_width: 160
+          download: 'https://openliberty.io/start/#runtime_betas'
+          versions:
+            - version: 26.0.0.5 Java 21
+              compatibility: 'https://openliberty.io/certifications/jakartaee/11/coreprofile/26.0.0.5-Java21-TCKResults.html'
+              download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/openliberty/runtime/release/26.0.0.5/openliberty-webProfile11-26.0.0.5.zip'
+            - version: 26.0.0.5 Java 17
+              compatibility: 'https://openliberty.io/certifications/jakartaee/11/coreprofile/26.0.0.5-Java17-TCKResults.html'
+              download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/openliberty/runtime/release/26.0.0.5/openliberty-webProfile11-26.0.0.5.zip'
+            - version: 24.0.0.11-beta Java 21
+              compatibility: 'https://openliberty.io/certifications/jakartaee/11/coreprofile/24.0.0.11-beta-Java21-TCKResults.html'
+              download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/openliberty/runtime/beta/24.0.0.11-beta/openliberty-24.0.0.11-beta.zip'
+            - version: 24.0.0.11-beta, Java 17
+              compatibility: 'https://openliberty.io/certifications/jakartaee/11/coreprofile/24.0.0.11-beta-Java17-TCKResults.html'
+              download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/openliberty/runtime/beta/24.0.0.11-beta/openliberty-24.0.0.11-beta.zip'
         - name: WildFly
-          vendor: Red Hat 
+          vendor: Red Hat
           image: '/images/compatible_products/red-hat-wildfly-logo.png'
           image_width: 100
           download: 'https://wildfly.org/downloads'
@@ -71,7 +248,7 @@ sets:
               compatibility: 'https://github.com/wildfly/certifications/blob/EE11/WildFly_Preview_34.0.0.Final/jakarta-core-jdk21.adoc'
               download_url: 'https://github.com/wildfly/wildfly/releases/download/34.0.0.Final/wildfly-preview-34.0.0.Final.zip'
             - version: 34.0.0.Final, Java 17
-              compatibility: 'https://github.com/wildfly/certifications/blob/EE11/WildFly_Preview_34.0.0.Final/jakarta-core-jdk17.adoc' 
+              compatibility: 'https://github.com/wildfly/certifications/blob/EE11/WildFly_Preview_34.0.0.Final/jakarta-core-jdk17.adoc'
               download_url: 'https://github.com/wildfly/wildfly/releases/download/34.0.0.Final/wildfly-preview-34.0.0.Final.zip'
         - name: FUJITSU Software Enterprise Application Platform
           vendor: Fujitsu Limited
@@ -80,23 +257,32 @@ sets:
           download: 'https://www.fujitsu.com/jp/software/applatform/'
           versions:
             - version: 2.0.0
-              compatibility: 'https://www.fujitsu.com/jp/products/software/middleware/business-middleware/middleware/applatform/jakartaee-report/eap200-ee11core-tck-results/#top'
+              compatibility: 'https://docs.fujitsu/documents/002474/eap200-ee11core-tck-results.pdf'
               download_url: 'https://www.fujitsu.com/jp/products/software/middleware/business-middleware/middleware/applatform/'
-        - name: Payara Server Community
-          vendor: Payara Services Limited
-          image: '/images/compatible_products/payara-server-community-logo.svg'
+        - name: Azul Payara Community
+          vendor: Azul Systems, Inc
+          image: '/images/compatible_products/azul-payara-community-logo.svg'
           image_width: 195
-          download: 'https://www.payara.fish/downloads/payara-platform-community-edition/'
+          download: 'https://www.azul.com/downloads/azul-payara-community-edition/'
           versions:
             - version: 7.2024.1.Alpha3
               compatibility: 'https://docs.payara.fish/community/docs/Jakarta%20EE%20Certification/7.2024.1.Alpha3/7.2024.1.Alpha3%20Core%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/downloads/payara-platform-community-edition/' 
+              download_url: 'https://www.azul.com/downloads/azul-payara-community-edition/'
 
   - jakartaee_version: 10
     items:
     - title: Jakarta EE 10 Platform
       release: "/release/10"
       items:
+        - name: AISWare FlyingServer
+          vendor: AsiaInfo Technologies Limited
+          image: '/images/compatible_products/aisware_flyingServer_logo.svg'
+          image_width: 195
+          download: 'http://asiainfoah.com/#/product/flyingserver'
+          versions:
+          - version: V5.0.0
+            compatibility: "https://github.com/AsiainfoAnhui/aisware_flyingserver_v2_ee8/blob/master/JakartaEE10/Platform_TCK_Result/TCK_RESULT.MD"
+            download_url: "https://www.asiainfo.com/zh_cn/product_aisware_flyingServer.html"
         - name: Apusic AAS
           vendor: Kingdee Apusic Cloud Computing Co., Ltd.
           image: '/images/compatible_products/aas.jpg'
@@ -113,8 +299,11 @@ sets:
           download: 'https://www.bessystem.com/product/0ad9b8c4d6af462b8d15723a5f25a87d/info?p=101#page-2'
           versions:
             - version: v11.0.0
-              compatibility: https://www.bessystem.com/certifications/jakartaee/platform10.0/11.0.0-TCKResults.html 
+              compatibility: https://www.bessystem.com/certifications/jakartaee/platform10.0/11.0.0-TCKResults.html
               download_url: https://www.bessystem.com/
+            - version: 'v9.5'
+              compatibility: 'https://www.bessystem.com/certifications/jakartaee/platform10.0/9.5-TCKResults.html'
+              download_url: 'https://www.bessystem.com/product/0ad9b8c4d6af462b8d15723a5f25a87d/info?p=101#page-2'
         - name: Eclipse GlassFish
           vendor: Eclipse Foundation
           image: '/images/compatible_products/glassfish_logo.svg'
@@ -131,10 +320,10 @@ sets:
           download: 'https://www.fujitsu.com/jp/software/applatform/'
           versions:
             - version: 1.2.0
-              compatibility: 'https://www.fujitsu.com/jp/products/software/middleware/business-middleware/middleware/applatform/jakartaee-report/eap120-ee10full-tck-results/'
+              compatibility: 'https://docs.fujitsu/documents/002474/eap120-ee10full-tck-results.pdf'
               download_url: 'https://www.fujitsu.com/jp/products/software/middleware/business-middleware/middleware/applatform/'
             - version: 1.1.0
-              compatibility: 'https://www.fujitsu.com/jp/products/software/middleware/business-middleware/middleware/applatform/jakartaee-report/eap110-ee10full-tck-results'
+              compatibility: 'https://docs.fujitsu/documents/002474/eap110-ee10full-tck-results.pdf'
               download_url: 'https://www.fujitsu.com/jp/products/software/middleware/business-middleware/middleware/applatform/'
         - name: IBM WebSphere Liberty
           vendor: IBM Corporation
@@ -154,9 +343,17 @@ sets:
           image_width: 195
           download: 'http://www.inforbus.com/as.html'
           versions:
-          - version: 10.0.10
+          - version: 10
             compatibility: 'http://www.inforbus.com/InforsuiteAS/platform-tckresults/FullPlatform10/index.html'
             download_url: 'http://www.inforbus.com/as.html'
+        - name: LENA
+          vendor: LG CNS Co., Ltd.
+          image: '/images/compatible_products/lena-logo.svg'
+          download: 'https://solution.lgcns.com/en/solution/lena'
+          versions:
+            - version: 1.3
+              compatibility: 'https://docs.lenalab.org/resources/certifications/LENA-1.3_tck-results.html'
+              download_url: 'https://solution.lgcns.com/en/solution/lena'
         - name: Open Liberty
           vendor: IBM Corporation
           image: '/images/compatible_products/ibm-open-liberty-logo.svg'
@@ -165,66 +362,90 @@ sets:
           versions:
             - version: 23.0.0.3, Java 17
               compatibility: 'https://openliberty.io/certifications/jakartaee/10/platform/23.0.0.3-Java17-TCKResults.html'
-              download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/openliberty/runtime/release/23.0.0.3/openliberty-jakartaee10-23.0.0.3.zip' 
+              download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/openliberty/runtime/release/23.0.0.3/openliberty-jakartaee10-23.0.0.3.zip'
             - version: 23.0.0.3, Java 11
               compatibility: 'https://openliberty.io/certifications/jakartaee/10/platform/23.0.0.3-Java11-TCKResults.html'
-              download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/openliberty/runtime/release/23.0.0.3/openliberty-jakartaee10-23.0.0.3.zip' 
-        - name: Payara Server Community
-          vendor: Payara Services Limited
-          image: '/images/compatible_products/payara-server-community-logo.svg'
+              download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/openliberty/runtime/release/23.0.0.3/openliberty-jakartaee10-23.0.0.3.zip'
+        - name: Azul Payara Community
+          vendor: Azul Systems, Inc
+          image: '/images/compatible_products/azul-payara-community-logo.svg'
           image_width: 195
-          download: 'https://www.payara.fish/downloads/payara-platform-community-edition/'
+          download: 'https://www.azul.com/downloads/azul-payara-community-edition/'
           versions:
             - version: 6.2024.9
               compatibility: 'https://docs.payara.fish/community/docs/Jakarta%20EE%20Certification/6.2024.9/6.2024.9%20Platform%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/downloads/payara-platform-community-edition/'
+              download_url: 'https://www.azul.com/downloads/azul-payara-community-edition/'
             - version: 6.2023.12
               compatibility: 'https://docs.payara.fish/community/docs/Jakarta%20EE%20Certification/6.2023.12/6.2023.12%20Platform%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/downloads/payara-platform-community-edition/'
+              download_url: 'https://www.azul.com/downloads/azul-payara-community-edition/'
             - version: 6.2023.7
               compatibility: 'https://docs.payara.fish/community/docs/Jakarta%20EE%20Certification/6.2023.7/6.2023.7%20Platform%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/downloads/payara-platform-community-edition/'
+              download_url: 'https://www.azul.com/downloads/azul-payara-community-edition/'
             - version: 6.2022.1
               compatibility: 'https://docs.payara.fish/community/docs/6.2022.1/Jakarta%20EE%20Certification/6.2022.1/6.2022.1%20Platform%20TCK%20Results.html'
               download_url: 'https://github.com/payara/Payara/releases/tag/payara-server-6.2022.1'
             - version: 6.2022.1.Alpha4
               compatibility: 'https://docs.payara.fish/community/docs/6.2022.1.alpha4/Jakarta%20EE%20Certification/6.2022.1.Alpha4/6.2022.1.Alpha4%20Platform%20TCK%20Results.html'
               download_url: 'https://github.com/payara/Payara/releases/tag/payara-server-6.2022.1.Alpha4'
-        - name: Payara Server Enterprise
-          vendor: Payara Services Limited
-          image: '/images/compatible_products/payara-server-enterprise-logo.svg'
+        - name: Azul Payara
+          vendor: Azul Systems, Inc
+          image: '/images/compatible_products/azul-payara-server-logo.svg'
           image_width: 195
-          download: 'https://www.payara.fish/page/payara-enterprise-downloads/'
+          download: 'https://www.azul.com/azul-payara-trial/'
           versions:
             - version: 6.18.0
               compatibility: 'https://docs.payara.fish/enterprise/docs/Jakarta%20EE%20Certification/6.18.0/6.18.0%20Platform%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/page/payara-enterprise-downloads/'
+              download_url: 'https://www.azul.com/azul-payara-trial/'
             - version: 6.9.0, Web Profile
               compatibility: 'https://docs.payara.fish/enterprise/docs/Jakarta%20EE%20Certification/6.9.0/6.9.0%20(Web%20Profile)%20Web%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/page/payara-enterprise-downloads/'
+              download_url: 'https://www.azul.com/azul-payara-trial/'
             - version: 6.9.0
               compatibility: 'https://docs.payara.fish/enterprise/docs/Jakarta%20EE%20Certification/6.9.0/6.9.0%20Platform%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/page/payara-enterprise-downloads/'
+              download_url: 'https://www.azul.com/azul-payara-trial/'
             - version: 6.4.0
               compatibility: 'https://docs.payara.fish/enterprise/docs/Jakarta%20EE%20Certification/6.4.0/6.4.0%20Platform%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/page/payara-enterprise-downloads/'
+              download_url: 'https://www.azul.com/azul-payara-trial/'
+        - name: Primeton AppServer
+          vendor: Primeton
+          image: '/images/compatible_products/primeton_appserver_logo.png'
+          image_width: 195
+          download: 'https://primeton.com/products/pas/'
+          versions:
+            - version: 8.0
+              compatibility: 'https://www.primeton.com/products/pas/8.0/tck_results/JakartaEE10TCK.html'
+              download_url: 'https://www.primeton.com/products/pas/8.0/download/pas8.zip'
         - name: JBoss Enterprise Application Platform
           vendor: Red Hat
           image: '/images/compatible_products/red-hat-jboss-logo.png'
           image_width: 195
           download: 'http://www.redhat.com/en/technologies/jboss-middleware/application-platform'
           versions:
+            - version: 8.1.0, Java 21
+              compatibility: 'https://github.com/RedHatOfficial/jbosseap-certifications/blob/EE10/EAP-8.1.0/jakarta-full-platform-jdk21.adoc#tck-results'
+              download_url: 'https://www.redhat.com/en/technologies/jboss-middleware/application-platform'
+            - version: 8.1.0, Java 17
+              compatibility: 'https://github.com/RedHatOfficial/jbosseap-certifications/blob/EE10/EAP-8.1.0/jakarta-full-platform-jdk17.adoc#tck-results'
+              download_url: 'https://www.redhat.com/en/technologies/jboss-middleware/application-platform'
             - version: 8.0.0, Java 17
-              compatibility: 'https://github.com/RedHatOfficial/jbosseap-certifications/blob/EE10/EAP-8.0.0/jakarta-full-platform-jdk17.adoc#tck-results' 
+              compatibility: 'https://github.com/RedHatOfficial/jbosseap-certifications/blob/EE10/EAP-8.0.0/jakarta-full-platform-jdk17.adoc#tck-results'
               download_url: 'https://www.redhat.com/en/technologies/jboss-middleware/application-platform'
             - version: 8.0.0, Java 11
-              compatibility: 'https://github.com/RedHatOfficial/jbosseap-certifications/blob/EE10/EAP-8.0.0/jakarta-full-platform-jdk11.adoc#tck-results' 
+              compatibility: 'https://github.com/RedHatOfficial/jbosseap-certifications/blob/EE10/EAP-8.0.0/jakarta-full-platform-jdk11.adoc#tck-results'
               download_url: 'https://www.redhat.com/en/technologies/jboss-middleware/application-platform'
+        - name: Thunisoft Application Server
+          vendor: Beijing Thunisoft Information Technology Co.,Ltd
+          image: '/images/compatible_products/tas-logo.png'
+          image_width: 200
+          download: 'https://www.thunisoft.com/tasyyzjj/index.jhtml'
+          versions:
+          - version: 3.1
+            compatibility: 'https://www.thunisoft.com/tastckresults10/index.jhtml'
+            download_url: 'https://www.thunisoft.com/tasyyzjj/index.jhtml'
         - name: TongWeb Application Server
           vendor: Beijing TongTech Co., Ltd.
           image: '/images/compatible_products/tongweb.svg'
           image_width: 180
-          download: 'https://www.tongtech.com/dft/pctype/25.html'
+          download: 'https://www.tongtech.com/service.html'
           versions:
           - version: 8
             compatibility: 'https://www.tongtech.com/tongweb/tck810.html'
@@ -242,19 +463,19 @@ sets:
             compatibility: 'https://jpn.nec.com/webotx/appserver/ee10_tck_result_exp_12110000.html'
             download_url: 'https://jpn.nec.com/webotx/appserver/index.html'
         - name: WildFly
-          vendor: Red Hat 
+          vendor: Red Hat
           image: '/images/compatible_products/red-hat-wildfly-logo.png'
           image_width: 100
           download: 'https://wildfly.org/downloads'
           versions:
             - version: 33.0.0.Final, Java 21
-              compatibility: 'https://github.com/wildfly/certifications/blob/EE10/WildFly_33.0.0.Final/jakarta-full-platform-jdk21.adoc' 
+              compatibility: 'https://github.com/wildfly/certifications/blob/EE10/WildFly_33.0.0.Final/jakarta-full-platform-jdk21.adoc'
               download_url: 'https://www.wildfly.org/downloads/#33.0.0.Final'
             - version: 33.0.0.Final, Java 17
               compatibility: 'https://github.com/wildfly/certifications/blob/EE10/WildFly_33.0.0.Final/jakarta-full-platform-jdk17.adoc'
               download_url: 'https://www.wildfly.org/downloads/#33.0.0.Final'
             - version: 33.0.0.Final, Java 11
-              compatibility: 'https://github.com/wildfly/certifications/blob/EE10/WildFly_33.0.0.Final/jakarta-full-platform-jdk11.adoc' 
+              compatibility: 'https://github.com/wildfly/certifications/blob/EE10/WildFly_33.0.0.Final/jakarta-full-platform-jdk11.adoc'
               download_url: 'https://www.wildfly.org/downloads/#33.0.0.Final'
             - version: 27.0.0.Alpha5, Java 17
               compatibility: 'https://github.com/wildfly/certifications/blob/EE10/WildFly_27.0.0.Alpha5/jakarta-full-platform-jdk17.adoc'
@@ -293,8 +514,14 @@ sets:
           image_width: 195
           download: 'https://www.redhat.com/en/technologies/jboss-middleware/application-platform'
           versions:
+            - version: 8.1.0, Java 21
+              compatibility: 'https://github.com/RedHatOfficial/jbosseap-certifications/blob/EE10/EAP-8.1.0/jakarta-web-profile-jdk21.adoc#tck-results'
+              download_url: 'https://www.redhat.com/en/technologies/jboss-middleware/application-platform'
+            - version: 8.1.0, Java 17
+              compatibility: 'https://github.com/RedHatOfficial/jbosseap-certifications/blob/EE10/EAP-8.1.0/jakarta-web-profile-jdk17.adoc#tck-results'
+              download_url: 'https://www.redhat.com/en/technologies/jboss-middleware/application-platform'
             - version: 8.0.0, Java 17
-              compatibility: 'https://github.com/RedHatOfficial/jbosseap-certifications/blob/EE10/EAP-8.0.0/jakarta-web-profile-jdk17.adoc#tck-results' 
+              compatibility: 'https://github.com/RedHatOfficial/jbosseap-certifications/blob/EE10/EAP-8.0.0/jakarta-web-profile-jdk17.adoc#tck-results'
               download_url: 'https://www.redhat.com/en/technologies/jboss-middleware/application-platform'
             - version: 8.0.0, Java 11
               compatibility: 'https://github.com/RedHatOfficial/jbosseap-certifications/blob/EE10/EAP-8.0.0/jakarta-web-profile-jdk11.adoc#tck-results'
@@ -307,42 +534,42 @@ sets:
           versions:
             - version: 23.0.0.3, Java 17
               compatibility: 'https://openliberty.io/certifications/jakartaee/10/webprofile/23.0.0.3-Java17-TCKResults.html'
-              download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/openliberty/runtime/release/23.0.0.3/openliberty-webProfile10-23.0.0.3.zip' 
+              download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/openliberty/runtime/release/23.0.0.3/openliberty-webProfile10-23.0.0.3.zip'
             - version: 23.0.0.3, Java 11
               compatibility: 'https://openliberty.io/certifications/jakartaee/10/webprofile/23.0.0.3-Java11-TCKResults.html'
-              download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/openliberty/runtime/release/23.0.0.3/openliberty-webProfile10-23.0.0.3.zip' 
-        - name: Payara Server Community
-          vendor: Payara Services Limited
-          image: '/images/compatible_products/payara-server-community-logo.svg'
+              download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/openliberty/runtime/release/23.0.0.3/openliberty-webProfile10-23.0.0.3.zip'
+        - name: Azul Payara Community
+          vendor: Azul Systems, Inc
+          image: '/images/compatible_products/azul-payara-community-logo.svg'
           image_width: 195
-          download: 'https://www.payara.fish/downloads/payara-platform-community-edition/'
+          download: 'https://www.azul.com/downloads/azul-payara-community-edition/'
           versions:
             - version: 6.2024.9, Web Profile
               compatibility: 'https://docs.payara.fish/community/docs/Jakarta%20EE%20Certification/6.2024.9/6.2024.9%20(Web%20Profile)%20Web%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/downloads/payara-platform-community-edition/'
+              download_url: 'https://www.azul.com/downloads/azul-payara-community-edition/'
             - version: 6.2023.12, Web Profile
               compatibility: 'https://docs.payara.fish/community/docs/Jakarta%20EE%20Certification/6.2023.12/6.2023.12%20(Web%20Profile)%20Web%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/downloads/payara-platform-community-edition/'
+              download_url: 'https://www.azul.com/downloads/azul-payara-community-edition/'
             - version: 6.2023.7, Web Profile
               compatibility: 'https://docs.payara.fish/community/docs/Jakarta%20EE%20Certification/6.2023.7/6.2023.7%20(Web%20Profile)%20Web%20TCK%20Results.html'
-              download_url: https://www.payara.fish/downloads/payara-platform-community-edition/
+              download_url: 'https://www.azul.com/downloads/azul-payara-community-edition/'
             - version: 6.2022.1, Web Profile
               compatibility: 'https://docs.payara.fish/community/docs/6.2022.1/Jakarta%20EE%20Certification/6.2022.1/6.2022.1%20Web%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/downloads/payara-platform-community-edition/'
-        - name: Payara Server Enterprise
-          vendor: Payara Services Limited
-          image: '/images/compatible_products/payara-server-enterprise-logo.svg'
+              download_url: 'https://www.azul.com/downloads/azul-payara-community-edition/'
+        - name: Azul Payara
+          vendor: Azul Systems, Inc
+          image: '/images/compatible_products/azul-payara-server-logo.svg'
           image_width: 195
-          download: 'https://www.payara.fish/page/payara-enterprise-downloads/'
+          download: 'https://www.azul.com/azul-payara-trial/'
           versions:
             - version: 6.18.0, Web Profile
               compatibility: 'https://docs.payara.fish/enterprise/docs/Jakarta%20EE%20Certification/6.18.0/6.18.0%20(Web%20Profile)%20Web%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/page/payara-enterprise-downloads/'
+              download_url: 'https://www.azul.com/azul-payara-trial/'
             - version: 6.4.0, Web Profile
               compatibility: 'https://docs.payara.fish/enterprise/docs/Jakarta%20EE%20Certification/6.4.0/6.4.0%20(Web%20Profile)%20Web%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/page/payara-enterprise-downloads/'
+              download_url: 'https://www.azul.com/azul-payara-trial/'
         - name: WildFly
-          vendor: Red Hat 
+          vendor: Red Hat
           image: '/images/compatible_products/red-hat-wildfly-logo.png'
           image_width: 100
           download: 'https://wildfly.org/downloads'
@@ -396,8 +623,14 @@ sets:
           image_width: 195
           download: 'https://www.redhat.com/en/technologies/jboss-middleware/application-platform'
           versions:
+            - version: 8.1.0, Java 21
+              compatibility: 'https://github.com/RedHatOfficial/jbosseap-certifications/blob/EE10/EAP-8.1.0/jakarta-core-jdk21.adoc#tck-results'
+              download_url: 'https://www.redhat.com/en/technologies/jboss-middleware/application-platform'
+            - version: 8.1.0, Java 17
+              compatibility: 'https://github.com/RedHatOfficial/jbosseap-certifications/blob/EE10/EAP-8.1.0/jakarta-core-jdk17.adoc#tck-results'
+              download_url: 'https://www.redhat.com/en/technologies/jboss-middleware/application-platform'
             - version: 8.0.0, Java 17
-              compatibility: 'https://github.com/RedHatOfficial/jbosseap-certifications/blob/EE10/EAP-8.0.0/jakarta-core-jdk17.adoc#tck-results' 
+              compatibility: 'https://github.com/RedHatOfficial/jbosseap-certifications/blob/EE10/EAP-8.0.0/jakarta-core-jdk17.adoc#tck-results'
               download_url: 'https://www.redhat.com/en/technologies/jboss-middleware/application-platform'
             - version: 8.0.0, Java 11
               compatibility: 'https://github.com/RedHatOfficial/jbosseap-certifications/blob/EE10/EAP-8.0.0/jakarta-core-jdk11.adoc#tck-results'
@@ -414,63 +647,63 @@ sets:
             - version: 23.0.0.3, Java 11
               compatibility: 'https://openliberty.io/certifications/jakartaee/10/coreprofile/23.0.0.3-Java11-TCKResults.html'
               download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/openliberty/runtime/release/23.0.0.3/openliberty-microProfile6-23.0.0.3.zip'
-        - name: Payara Server Community
-          vendor: Payara Services Limited
-          image: '/images/compatible_products/payara-server-community-logo.svg'
+        - name: Azul Payara Community
+          vendor: Azul Systems, Inc
+          image: '/images/compatible_products/azul-payara-community-logo.svg'
           image_width: 195
-          download: 'https://www.payara.fish/downloads/payara-platform-community-edition/'
+          download: 'https://www.azul.com/downloads/azul-payara-community-edition/'
           versions:
             - version: 6.2024.9
               compatibility: 'https://docs.payara.fish/community/docs/Jakarta%20EE%20Certification/6.2024.9/6.2024.9%20Core%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/downloads/payara-platform-community-edition/'
+              download_url: 'https://www.azul.com/downloads/azul-payara-community-edition/'
             - version: 6.2024.9, Web Profile
               compatibility: 'https://docs.payara.fish/community/docs/Jakarta%20EE%20Certification/6.2024.9/6.2024.9%20(Web%20Profile)%20Web%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/downloads/payara-platform-community-edition/'
+              download_url: 'https://www.azul.com/downloads/azul-payara-community-edition/'
             - version: 6.2023.12
               compatibility: 'https://docs.payara.fish/community/docs/Jakarta%20EE%20Certification/6.2023.12/6.2023.12%20Core%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/downloads/payara-platform-community-edition/'
+              download_url: 'https://www.azul.com/downloads/azul-payara-community-edition/'
             - version: 6.2023.12, Web Profile
               compatibility: 'https://docs.payara.fish/community/docs/Jakarta%20EE%20Certification/6.2023.12/6.2023.12%20(Web%20Profile)%20Core%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/downloads/payara-platform-community-edition/'
+              download_url: 'https://www.azul.com/downloads/azul-payara-community-edition/'
             - version: 6.2023.7
               compatibility: 'https://docs.payara.fish/community/docs/Jakarta%20EE%20Certification/6.2023.7/6.2023.7%20Core%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/downloads/payara-platform-community-edition/'
+              download_url: 'https://www.azul.com/downloads/azul-payara-community-edition/'
             - version: 6.2023.7, Web Profile
               compatibility: 'https://docs.payara.fish/community/docs/Jakarta%20EE%20Certification/6.2023.7/6.2023.7%20(Web%20Profile)%20Core%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/downloads/payara-platform-community-edition/'
+              download_url: 'https://www.azul.com/downloads/azul-payara-community-edition/'
             - version: 6.2022.1
               compatibility: 'https://docs.payara.fish/community/docs/6.2022.1/Jakarta%20EE%20Certification/6.2022.1/6.2022.1%20Core%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/downloads/payara-platform-community-edition/'
+              download_url: 'https://www.azul.com/downloads/azul-payara-community-edition/'
             - version: 6.2022.1, Web Profile
               compatibility: 'https://docs.payara.fish/community/docs/6.2022.1/Jakarta%20EE%20Certification/6.2022.1/6.2022.1%20(Web%20Profile)%20Core%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/downloads/payara-platform-community-edition/'              
+              download_url: 'https://www.azul.com/downloads/azul-payara-community-edition/'
             - version: 6.2022.1.Alpha3
               compatibility: 'https://docs.payara.fish/community/docs/6.2022.1.alpha3/Jakarta%20EE%20Certification/6.2022.1.Alpha3/6.2022.1.Alpha3%20Core%20TCK%20Results.html'
               download_url: 'https://docs.payara.fish/community/docs/6.2022.1.alpha3/Jakarta%20EE%20Certification/6.2022.1.Alpha3/6.2022.1.Alpha3%20Core%20TCK%20Results.html'
-        - name: Payara Server Enterprise
-          vendor: Payara Services Limited
-          image: '/images/compatible_products/payara-server-enterprise-logo.svg'
+        - name: Azul Payara
+          vendor: Azul Systems, Inc
+          image: '/images/compatible_products/azul-payara-server-logo.svg'
           image_width: 195
-          download: 'https://www.payara.fish/page/payara-enterprise-downloads/'
+          download: 'https://www.azul.com/azul-payara-trial/'
           versions:
             - version: 6.18.0
               compatibility: 'https://docs.payara.fish/enterprise/docs/Jakarta%20EE%20Certification/6.18.0/6.18.0%20Core%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/page/payara-enterprise-downloads/'
+              download_url: 'https://www.azul.com/azul-payara-trial/'
             - version: 6.18.0, Web Profile
               compatibility: 'https://docs.payara.fish/enterprise/docs/Jakarta%20EE%20Certification/6.18.0/6.18.0%20(Web%20Profile)%20Core%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/page/payara-enterprise-downloads/'
+              download_url: 'https://www.azul.com/azul-payara-trial/'
             - version: 6.9.0, Web Profile
               compatibility: 'https://docs.payara.fish/enterprise/docs/Jakarta%20EE%20Certification/6.9.0/6.9.0%20(Web%20Profile)%20Core%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/page/payara-enterprise-downloads/'
+              download_url: 'https://www.azul.com/azul-payara-trial/'
             - version: 6.9.0
               compatibility: 'https://docs.payara.fish/enterprise/docs/Jakarta%20EE%20Certification/6.9.0/6.9.0%20Core%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/page/payara-enterprise-downloads/'
+              download_url: 'https://www.azul.com/azul-payara-trial/'
             - version: 6.4.0
               compatibility: 'https://docs.payara.fish/enterprise/docs/Jakarta%20EE%20Certification/6.4.0/6.4.0%20Core%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/page/payara-enterprise-downloads/'
+              download_url: 'https://www.azul.com/azul-payara-trial/'
             - version: 6.4.0, Web Profile
               compatibility: 'https://docs.payara.fish/enterprise/docs/Jakarta%20EE%20Certification/6.4.0/6.4.0%20(Web%20Profile)%20Core%20TCK%20Results.html'
-              download_url: 'https://www.payara.fish/page/payara-enterprise-downloads/'
+              download_url: 'https://www.azul.com/azul-payara-trial/'
         - name: WildFly
           vendor: Red Hat
           image: '/images/compatible_products/red-hat-wildfly-logo.png'
@@ -522,6 +755,9 @@ sets:
           - version: v10.0.0
             compatibility: https://www.bessystem.com/certifications/jakartaee/platform9.1/10.0.0-TCKResults.html
             download_url: https://www.bessystem.com/product/0ad9b8c4d6af462b8d15723a5f25a87d/info?p=101#page-2
+          - version: 'v9.5'
+            compatibility: 'https://www.bessystem.com/certifications/jakartaee/platform9.1/9.5-TCKResults.html'
+            download_url: 'https://www.bessystem.com/product/0ad9b8c4d6af462b8d15723a5f25a87d/info?p=101#page-2'
       - name: Eclipse GlassFish
         vendor: Eclipse Foundation
         image: '/images/compatible_products/glassfish_logo.svg'
@@ -549,6 +785,15 @@ sets:
         - version: 21.0.0.12, Java 8
           compatibility: 'https://openliberty.io/certifications/jakartaee/9.1/platform/21.0.0.12-Java8-TCKResults.html'
           download_url: 'https://public.dhe.ibm.com/ibmdl/export/pub/software/openliberty/runtime/release/2021-11-17_1256/openliberty-jakartaee9-21.0.0.12.zip'
+      - name: Oracle WebLogic Server
+        vendor: Oracle Corporation
+        image: '/images/compatible_products/oracle_weblogic_server.svg'
+        image_width: 150
+        download: 'https://www.oracle.com/middleware/technologies/weblogic-server-downloads.html'
+        versions:
+        - version: '15.1.1.0'
+          compatibility: 'https://www.oracle.com/middleware/technologies/jakartaee_report.html'
+          download_url: 'https://www.oracle.com/middleware/technologies/weblogic-server-installers-downloads.html'
       - name: WildFly
         vendor: Red Hat
         image: '/images/compatible_products/red-hat-wildfly-logo.png'
@@ -573,11 +818,11 @@ sets:
         - version: 6.1.0
           compatibility: 'https://managecat.com/tck-test-results'
           download_url: 'https://download.managecat.com/6.1.0/managefish-fullprofile-6.1.0.zip'
-      - name: Payara Server Community
-        vendor: Payara Services Limited
-        image: '/images/compatible_products/payara_server.png'
-        image_width: 195
-        download: 'https://www.payara.fish/downloads/'
+      - name: Azul Payara Community
+        vendor: Azul Systems, Inc
+        image: '/images/compatible_products/azul-payara-community-logo.svg'
+        image_width: 200
+        download: 'https://www.azul.com/downloads/azul-payara-community-edition/'
         versions:
         - version: 6.2021.1 Alpha 1
           compatibility: 'https://docs.payara.fish/community/docs/jakartaee-certification/6.2021.1.Alpha1/tck-results-full-6.2021.1.Alpha1.html'
@@ -595,16 +840,16 @@ sets:
         vendor: Beijing Thunisoft Information Technology Co.,Ltd
         image: '/images/compatible_products/tas-logo.png'
         image_width: 200
-        download: 'http://tas.thunisoft.com/download'
+        download: 'https://www.thunisoft.com/tasyyzjj/index.jhtml'
         versions:
         - version: 3.0
           compatibility: 'https://www.thunisoft.com/tastckresults91/index.jhtml'
-          download_url: 'http://tas.thunisoft.com/download'
+          download_url: 'https://www.thunisoft.com/tasyyzjj/index.jhtml'
       - name: TongWeb Application Server
         vendor: Beijing TongTech Co., Ltd.
         image: '/images/compatible_products/tongweb.svg'
         image_width: 180
-        download: 'https://www.tongtech.com/dft/pctype/25.html'
+        download: 'https://www.tongtech.com/service.html'
         versions:
         - version: 9
           compatibility: 'http://www.tongtech.com/tw9.jakarta-full-platform-9.1.html'
@@ -617,6 +862,9 @@ sets:
         versions:
         - version: 11
           compatibility: 'http://www.inforbus.com/InforsuiteAS/platform-tckresults/FullPlatform9.1/index.html'
+          download_url: 'http://www.inforbus.com/as.html'
+        - version: 10
+          compatibility: 'http://www.inforbus.com/InforsuiteAS/platform-tckresults/FullPlatform9.1/indexV10.html'
           download_url: 'http://www.inforbus.com/as.html'
       - name: IBM WebSphere Liberty
         vendor: IBM Corporation
@@ -726,15 +974,18 @@ sets:
         - version: 11
           compatibility: 'http://www.inforbus.com/InforsuiteAS/platform-tckresults/FullPlatform9.0/'
           download_url: 'http://www.inforbus.com/as.html'
+        - version: 10
+          compatibility: 'https://www.inforbus.com/InforsuiteAS/platform-tckresults/FullPlatform9.0/indexV10.html'
+          download_url: 'http://www.inforbus.com/as.html'
       - name: JEUS
         vendor: TmaxSoft Co., Ltd
         image: '/images/compatible_products/jeus-logo.svg'
-        image_width: 110
+        image_width: 80
         download: 'https://www.tmaxsoft.com/en/solution/view?solutionSeq=27'
         versions:
           - version: 9
             compatibility: 'https://www.tmaxsoft.com/jakee/JEUS9_JakartaEE9_Certification_Summary.html'
-            download_url: http://www.tmaxsoft.com/jakee/install/jeus9/jeus9-b15.zip 
+            download_url: http://www.tmaxsoft.com/jakee/install/jeus9/jeus9-b15.zip
       - name: Open Liberty
         vendor: IBM Corporation
         image: '/images/compatible_products/ibm-open-liberty-logo.svg'
@@ -762,6 +1013,9 @@ sets:
         - version: v10.0.0
           compatibility: 'https://www.bessystem.com/certifications/jakartaee/platform9/10.0.0-TCKResults.html'
           download_url: 'https://www.bessystem.com/product/0ad9b8c4d6af462b8d15723a5f25a87d/info?p=101#page-2'
+        - version: 'v9.5'
+          compatibility: 'https://www.bessystem.com/certifications/jakartaee/platform9/9.5-TCKResults.html'
+          download_url: 'https://www.bessystem.com/product/0ad9b8c4d6af462b8d15723a5f25a87d/info?p=101#page-2'
       - name: Apusic AAS
         vendor: Kingdee Apusic Cloud Computing Co., Ltd.
         image: '/images/compatible_products/aas.jpg'
@@ -771,6 +1025,18 @@ sets:
         - version: 10-EE9
           compatibility: 'https://www.apusic.com/about/aas_v10_ee9_full.html'
           download_url: 'https://www.apusic.com/list-117.html'
+      - name: 'TongWeb Application Server'
+        vendor: 'Beijing TongTech Co., Ltd.'
+        image: '/images/compatible_products/tongweb.svg'
+        image_width: 180
+        download: 'https://www.tongtech.com/service.html'
+        versions:
+        - version: 8
+          compatibility: 'https://www.tongtech.com/tongweb/tck890.html'
+          download_url: 'https://www.tongtech.com/service.html'
+        - version: 7
+          compatibility: 'https://www.tongtech.com/tongweb/tck790.html'
+          download_url: 'https://www.tongtech.com/service.html'
 
     - title: Jakarta EE 9 Web Profile
       items:
@@ -816,7 +1082,7 @@ sets:
     - title: Jakarta EE 8 Platform
       release: "/release/8"
       items:
-      - name: AISWare Flying Server
+      - name: AISWare FlyingServer
         vendor: Hunan AsiaInfo Anhui Technology Limited
         image: '/images/compatible_products/aisware_flyingServer_logo.svg'
         image_width: 195
@@ -825,32 +1091,41 @@ sets:
         - version: 2.0.0
           compatibility: 'https://github.com/AsiainfoAnhui/aisware_flyingserver_v2_ee8/blob/master/aisware_flyingserver_v2_ee8.md#tck-results'
           download_url: 'http://asiainfoah.com/#/product/flyingserver'
-      - name: Payara Server Enterprise
-        vendor: Payara Services Limited
-        image: '/images/compatible_products/payara-server-enterprise-logo.svg'
-        image_width: 195
-        download: 'https://www.payara.fish/downloads/'
+      - name: BES Application Server
+        vendor: Beijing Baolande Software Corporation
+        image: '/images/compatible_products/bes_application_server_for_eclipse.svg'
+        image_width: 100
+        download: 'https://www.bessystem.com/product/0ad9b8c4d6af462b8d15723a5f25a87d/info?p=101#page-2'
+        versions:
+          - version: 'v9.5'
+            compatibility: 'https://www.bessystem.com/certifications/jakartaee/platform8/9.5-TCKResults.html'
+            download_url: https://www.bessystem.com/
+      - name: Azul Payara
+        vendor: Azul Systems, Inc
+        image: '/images/compatible_products/azul-payara-server-logo.svg'
+        image_width: 200
+        download: 'https://www.azul.com/azul-payara-trial/'
         versions:
         - version: 5.67.0
           compatibility: 'https://docs.payara.fish/enterprise/docs/5.67.0/Jakarta%20EE%20Certification/5.67.0/5.67.0%20Platform%20TCK%20Results.html'
-          download_url: 'https://www.payara.fish/page/payara-enterprise-downloads/'
+          download_url: 'https://www.azul.com/azul-payara-trial/'
         - version: 5.58.0
           compatibility: 'https://docs.payara.fish/enterprise/docs/5.58.0/Jakarta%20EE%20Certification/5.58.0/5.58.0%20Platform%20TCK%20Results.html'
-          download_url: 'https://www.payara.fish/page/payara-enterprise-downloads/'
+          download_url: 'https://www.azul.com/azul-payara-trial/'
         - version: 5.53.0
           compatibility: 'https://docs.payara.fish/enterprise/docs/5.53.0/Jakarta%20EE%20Certification/5.53.0/5.53.0%20Platform%20TCK%20Results.html'
-          download_url: 'https://www.payara.fish/page/payara-enterprise-downloads/'
+          download_url: 'https://www.azul.com/azul-payara-trial/'
         - version: 5.43.0
           compatibility: 'https://docs.payara.fish/enterprise/docs/Jakarta%20EE%20Certification/5.43.0/5.43.0%20Web%20TCK%20Results.html'
           download_url: 'https://docs.payara.fish/enterprise/docs/Jakarta%20EE%20Certification/5.43.0/5.43.0%20Web%20TCK%20Results.html'
         - version: 5.28.1
           compatibility: 'https://docs.payara.fish/enterprise/docs/jakartaee-certification/5.28.1/tck-results-full-5.28.1.html'
           download_url: 'https://docs.payara.fish/enterprise/docs/jakartaee-certification/5.28.1/tck-results-full-5.28.1.html'
-      - name: Payara Server Community
-        vendor: Payara Services Limited
-        image: '/images/compatible_products/payara_server.png'
-        image_width: 195
-        download: 'https://www.payara.fish/downloads/'
+      - name: Azul Payara Community
+        vendor: Azul Systems, Inc
+        image: '/images/compatible_products/azul-payara-community-logo.svg'
+        image_width: 200
+        download: 'https://www.azul.com/downloads/azul-payara-community-edition/'
         versions:
         - version: 5.2021.4
           compatibility: 'https://docs.payara.fish/community/docs/jakartaee-certification/5.2021.4/tck-results-full-5.2021.4.html'
@@ -903,14 +1178,14 @@ sets:
         vendor: TmaxSoft Co., Ltd
         image: '/images/compatible_products/jeus-logo.svg'
         image_width: 110
-        download: 'https://kr.tmaxsoft.com/jakee/jeus8-b266.zip'
+        download: 'https://www.tmaxsoft.com/products/jeuswebtob/'
         versions:
           - version: 21
             compatibility: 'https://kr.tmaxsoft.com/jakee/JEUS21_JakartaEE8_Certification_Summary.html'
             download_url: https://kr.tmaxsoft.com/jakee/jeus21-b425-SNAPSHOT.zip
           - version: 8.5
             compatibility: 'https://kr.tmaxsoft.com/jakee/JEUS8.5_Full_Profile_Certification_Summary.html'
-            download_url: 'https://kr.tmaxsoft.com/jakee/JEUS8.5_Full_Profile_Certification_Summary.html'
+            download_url: 'https://kr.tmaxsoft.com/jakee/jeus8-b266.zip'
 
       - name: Primeton AppServer
         vendor: Primeton
@@ -942,7 +1217,7 @@ sets:
         download: 'https://www.fujitsu.com/jp/software/applatform/'
         versions:
         - version: 1.0
-          compatibility: 'https://www.fujitsu.com/jp/products/software/middleware/business-middleware/middleware/applatform/jakartaee-report/eap100-ee8full-tck-results/'
+          compatibility: 'https://docs.fujitsu/documents/002474/eap100-ee8full-tck-results.pdf'
           download_url: 'https://www.fujitsu.com/jp/products/software/middleware/business-middleware/middleware/applatform/jakartaee-report/eap100-ee8full-tck-results/'
 
       - name: FUJITSU Software Interstage Application Server
@@ -952,7 +1227,7 @@ sets:
         download: 'https://www.fujitsu.com/jp/software/interstage/apserver'
         versions:
         - version: 13.0
-          compatibility: 'https://www.fujitsu.com/jp/products/software/middleware/business-middleware/interstage/products/apserver/jakartaee-report/aps1300-ee8full-tck-results/'
+          compatibility: 'https://docs.fujitsu/documents/002472/aps1300-ee8full-tck-results.pdf'
           download_url: 'https://www.fujitsu.com/jp/products/software/middleware/business-middleware/interstage/products/apserver/jakartaee-report/aps1300-ee8full-tck-results/'
 
       - name: IBM WebSphere Liberty
@@ -969,13 +1244,13 @@ sets:
         vendor: Beijing Thunisoft Information Technology Co.,Ltd
         image: '/images/compatible_products/tas-logo.png'
         image_width: 200
-        download: 'http://tas.thunisoft.com/download'
+        download: 'https://www.thunisoft.com/tasyyzjj/index.jhtml'
         versions:
         - version: 2.8
-          compatibility: 'http://www.thunisoft.com/tastckresults/index.jhtml'
-          download_url: 'http://tas.thunisoft.com/download'
+          compatibility: 'https://www.thunisoft.com/tastckresults/index.jhtml'
+          download_url: 'https://www.thunisoft.com/tasyyzjj/index.jhtml'
 
-      - name: Oracle WebLogic Server 14c
+      - name: Oracle WebLogic Server
         vendor: Oracle Corporation
         image: '/images/compatible_products/oracle_weblogic_server.svg'
         image_width: 150
@@ -997,7 +1272,7 @@ sets:
         - version: 10
           compatibility: 'http://www.inforbus.com/InforsuiteAS/platform-tckresults/index1.html'
           download_url: 'http://www.inforbus.com/as.html'
-      
+
       - name: RockyAS
         vendor: Ping An Technology
         image: '/images/compatible_products/rockyas-logo.svg'
@@ -1012,7 +1287,7 @@ sets:
         vendor: Beijing TongTech Co., Ltd.
         image: '/images/compatible_products/tongweb.svg'
         image_width: 180
-        download: "https://www.tongtech.com/dft/pctype/25.html"
+        download: "https://www.tongtech.com/service.html"
         versions:
         - version: 8
           compatibility: 'http://www.tongtech.com/tw8.jakarta-full-platform-8.html'
@@ -1104,24 +1379,35 @@ sets:
           compatibility: 'https://www.ibm.com/cloud/websphere-liberty/profile-tckresults'
           download_url: 'https://www.ibm.com/cloud/websphere-liberty/profile-tckresults'
 
-      - name: Payara Server Enterprise
-        vendor: Payara Services Limited
-        image: '/images/compatible_products/payara-server-enterprise-logo.svg'
-        image_width: 195
-        download: 'https://www.payara.fish/downloads/'
+      - name: Azul Payara
+        vendor: Azul Systems, Inc
+        image: '/images/compatible_products/azul-payara-server-logo.svg'
+        image_width: 200
+        download: 'https://www.azul.com/azul-payara-trial/'
         versions:
         - version: 5.67.0, Web Profile
           compatibility: 'https://docs.payara.fish/enterprise/docs/5.67.0/Jakarta%20EE%20Certification/5.67.0/5.67.0%20Web%20TCK%20Results.html'
-          download_url: 'https://www.payara.fish/page/payara-enterprise-downloads/'
+          download_url: 'https://www.azul.com/azul-payara-trial/'
         - version: 5.58.0, Web Profile
           compatibility: 'https://docs.payara.fish/enterprise/docs/5.58.0/Jakarta%20EE%20Certification/5.58.0/5.58.0%20Web%20TCK%20Results.html'
-          download_url: 'https://www.payara.fish/page/payara-enterprise-downloads/'
+          download_url: 'https://www.azul.com/azul-payara-trial/'
         - version: 5.53.0, Web Profile
           compatibility: 'https://docs.payara.fish/enterprise/docs/5.53.0/Jakarta%20EE%20Certification/5.53.0/5.53.0%20Web%20TCK%20Results.html'
-          download_url: 'https://www.payara.fish/page/payara-enterprise-downloads/'
+          download_url: 'https://www.azul.com/azul-payara-trial/'
         - version: 5.43.0
           compatibility: 'https://docs.payara.fish/enterprise/docs/Jakarta%20EE%20Certification/5.43.0/5.43.0%20Web%20TCK%20Results.html'
           download_url: 'https://docs.payara.fish/enterprise/docs/Jakarta%20EE%20Certification/5.43.0/5.43.0%20Web%20TCK%20Results.html'
         - version: 5.28.1
           compatibility: 'https://docs.payara.fish/enterprise/docs/jakartaee-certification/5.28.1/tck-results-web-5.28.1.html'
           download_url: 'https://docs.payara.fish/enterprise/docs/jakartaee-certification/5.28.1/tck-results-web-5.28.1.html'
+          
+      - name: SofaEE
+        vendor: Ant Group CO., Ltd
+        image: '/images/compatible_products/sofaee-logo.jpeg'
+        image_width: 195
+        download: 'https://www.sofastack.com/page/sofaEE'
+        versions:
+        - version: 1.0.0
+          compatibility: 'https://www.sofastack.com/web/docs/sofaEETCKResult'
+          download_url: 'https://www.sofastack.com/web/page/sofaEE'
+

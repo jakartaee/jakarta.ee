@@ -1,0 +1,304 @@
+/**
+ * Copyright (c) 2021 Eclipse Foundation AISBL
+ *
+ * This program and the accompanying materials are made
+ * available under the terms of the Eclipse Public License 2.0
+ * which is available at https://www.eclipse.org/legal/epl-2.0/
+ *
+ * SPDX-License-Identifier: EPL-2.0
+ */
+
+// ========================================
+// Utility Classes
+// ========================================
+
+.font-light {
+  font-weight: 300;
+}
+
+.font-normal {
+  font-weight: 400;
+}
+
+.font-medium {
+  font-weight: 500;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.font-bold {
+  font-weight: 700;
+}
+
+.text-regular {
+  font-weight: 300;
+}
+
+.word-break {
+  word-spacing: 100vw;
+}
+
+.text-secondary {
+  color: @brand-primary-orange;
+  a {
+    color: @brand-primary-orange;
+    &:hover {
+      color: @brand-primary-orange;
+    }
+  }
+}
+
+.text-secondary-gray {
+  color: @brand-secondary-gray;
+}
+
+.text-secondary-lighter-gray {
+  color: @brand-secondary-lighter-gray;
+}
+
+.text-quaternary,
+.dark .text-quaternary {
+  color: @brand-secondary-yellow;
+}
+
+.text-primary-orange,
+.dark .text-primary-orange {
+  color: @brand-primary-orange;
+}
+
+.text-current {
+  color: currentColor;
+}
+
+// ========================================
+// Component-Specific Classes
+// ========================================
+
+// Heading overrides
+h1,
+.h1 {
+  font-size: 3.8rem;
+}
+
+h2,
+.h2 {
+  font-size: 2.8rem;
+}
+
+h3,
+.h3 {
+  font-size: 2.4rem;
+}
+
+h4,
+.h4 {
+  font-size: 2rem;
+}
+
+h5,
+.h5 {
+  font-size: 1.8rem;
+}
+
+h6,
+.h6 {
+  font-size: 1.4rem;
+}
+
+.btn.btn-lg {
+  font-size: 1.8rem;
+  padding: 1rem 2.5rem;
+}
+
+.featured-text {
+  font-family: @font-family-heading;
+  .font-normal;
+}
+
+.featured-heading {
+  .font-medium;
+  font-size: 3.6rem;
+
+  @media (min-width: @screen-sm-min) {
+    font-size: 4.5rem;
+  }
+}
+
+.big-text,
+.big-text-secondary {
+  .featured-text;
+  .font-semibold;
+  color: @brand-primary;
+  a {
+    color: @brand-primary;
+    &:hover {
+      color: darken(@brand-primary, 15%);
+    }
+    &.white {
+      color: @white;
+      &:hover {
+        color: @white;
+      }
+    }
+  }
+  &.italic {
+    font-style: italic;
+  }
+  &.uppercase {
+    text-transform: uppercase;
+  }
+}
+
+.big-text-secondary {
+  color: @brand-primary-orange;
+  a {
+    color: @brand-primary-orange;
+    &:hover {
+      color: darken(@brand-primary-orange, 15%);
+    }
+  }
+}
+
+.featured-text-sm {
+  .big-text;
+  font-size: 12px;
+}
+
+blockquote {
+  .font-semibold;
+  color: @brand-primary;
+  font-size: 1.6rem;
+  border-left: 4px solid currentColor;
+  padding-left: 1.5rem;
+  padding-top: 0;
+  padding-bottom: 0;
+  margin-left: 0;
+}
+
+.text-xs {
+  font-size: 1rem;
+}
+
+.text-sm {
+  font-size: 1.2rem;
+}
+
+.text-base {
+  font-size: 1.4rem;
+}
+
+.text-md {
+  font-size: 1.6rem;
+}
+
+.text-lg {
+  font-size: 1.8rem;
+}
+
+.text-xl {
+  font-size: 2rem;
+}
+
+// TODO: Remove once Bootstrap 4 is fully implemented
+.text-md-right {
+  @media (min-width: @screen-md) {
+    text-align: right;
+  }
+}
+
+.text-md-center {
+  @media (min-width: @screen-md-min) {
+    text-align: center;
+  }
+}
+
+// ========================================
+// Prose
+// ========================================
+
+@prose-heading-color: @brand-primary-dark-purple;
+@prose-strong-color: @prose-heading-color;
+@prose-link-color: @brand-primary-royal-blue;
+@prose-rule-color: @brand-primary-orange;
+@prose-body-color: #1e2230;
+
+.prose {
+  color: @prose-body-color;
+
+  p {
+    margin: 0 0 1.8rem;
+    font-size: 1.7rem;
+    line-height: 1.7;
+  }
+
+  strong {
+    color: @prose-strong-color;
+    font-weight: 700;
+  }
+
+  em {
+    font-style: italic;
+  }
+
+  a {
+    color: @prose-link-color;
+    text-decoration: underline;
+
+    &:hover {
+      color: darken(@prose-link-color, 15%);
+    }
+  }
+
+  h2, .h2,
+  h3, .h3,
+  h4, .h4 {
+    font-family: @font-family-heading;
+    font-weight: 700;
+    color: @prose-heading-color;
+  }
+
+  h2, .h2 {
+    margin: 6.4rem 0 2.2rem;
+    font-size: 3.1rem;
+    line-height: 1.15;
+
+    &::after {
+      content: "";
+      display: block;
+      width: 5.6rem;
+      height: 0.4rem;
+      margin-top: 1.2rem;
+      background-color: @prose-rule-color;
+      border-radius: 0.2rem;
+    }
+  }
+
+  h3, .h3 {
+    margin: 3.6rem 0 1.2rem;
+    font-size: 2.2rem;
+    line-height: 1.15;
+  }
+
+  h4, .h4 {
+    margin: 2.4rem 0 1rem;
+    font-size: 1.8rem;
+    line-height: 1.2;
+  }
+
+  ul, ol {
+    margin: 0 0 1.8rem;
+    padding-left: 2.5rem;
+    font-size: 1.7rem;
+    line-height: 1.7;
+  }
+
+  li {
+    margin-bottom: 1rem;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}

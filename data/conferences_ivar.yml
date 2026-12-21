@@ -1,56 +1,312 @@
 ---
 years:
 
+- year: 2027
+  conferences:
+
+  - name: Open Community Experience
+    url: https://ocxconf.org/
+    location: Brussels 🇧🇪
+    date: Apr 13-15
+    
+  - name: JavaLand
+    url: https://www.javaland.eu/en/home/
+    location: Rust 🇩🇪
+    date: Mar 2-4
+
+- year: 2026
+  conferences:
+
+  - name: Eclipse Java & IDE Meetup
+    url: https://eclipse.idloom.events/eclipse-idejava-meetup-india-2026
+    location: Bangalore 🇮🇳 
+    date: Dec 8
+    blog: https://www.agilejava.eu/2026/12/15/eclipse-java-ide-open-community-meetup-2026/
+
+  - name: JavAIfest
+    url: https://javafest.org/#
+    location: Bangalore 🇮🇳 
+    date: Dec 5
+    blog: https://www.agilejava.eu/2026/12/14/javaifest-2026/
+  
+  - name: JakartaOne Livestream
+    url: https://jakartaone.jakarta.ee/jakartaone-livestream-2026/
+    location: online 🌐
+    date: Dec 1
+    blog: https://www.agilejava.eu/2026/12/12/jakartaone-livestream-2026/
+
+  - name: Brisbane JUG
+    url: https://www.meetup.com/brisjvm/events/316992106/
+    location: Brisbane 🇦🇺
+    date: Nov 23
+    blog: https://www.agilejava.eu/2026/11/28/brisbane-jug-2026/
+
+  - name: ChurConf at Community over Code
+    url: https://au.churconf.com
+    location: Sydney 🇦🇺
+    date: Nov 18-19
+    blog: https://www.agilejava.eu/2026/11/21/churconf-at-community-over-code-2026/
+
+  - name: Melbourne JUG
+    url: https://www.meetup.com/melbourne-java-jvm-users-group/events/317085908/
+    location: Melbourne 🇦🇺
+    date: Nov 16
+    blog: https://www.agilejava.eu/2026/11/17/melbourne-jug-2026/
+
+  - name: Porto Tech Hub
+    url: https://portotechhub.com/
+    location: Porto 🇵🇹
+    date: Nov 10
+    blog: https://www.agilejava.eu/2026/11/11/porto-tech-hub-2026/
+   
+  - name: Devoxx Morocco
+    url: https://devoxx.ma/
+    location: Casablanca 🇲🇦
+    date: Nov 4-5
+    blog: https://www.agilejava.eu/2026/11/08/devoxx-morocco-2026/
+
+  - name: JCON USA
+    url: https://2026.usa.jcon.one/
+    location: Atlanta, GA 🇺🇸
+    date: Oct 26-29
+    blog: https://www.agilejava.eu/2026/10/31/jcon-usa-2026/
+
+  - name: IBM TexchXchange
+    url: https://www.ibm.com/events/techxchange
+    location: Atlanta, GA 🇺🇸
+    date: Oct 26-29
+    blog: https://www.agilejava.eu/2026/10/30/ibm-techxchange-2026/
+
+  - name: dev2next
+    url: https://www.dev2next.com/
+    location: Lone Tree, CO 🇺🇸
+    date: Oct 12-15
+    blog: https://www.agilejava.eu/2026/10/17/dev2next-2026/
+
+  - name: New York Java SIG
+    url: https://www.javasig.com
+    location: New York, NY 🇺🇸
+    date: Sep 17
+    blog: https://www.agilejava.eu/2026/09/18/new-york-java-sig-2026/
+
+  - name: Garden State JUG
+    url: https://gsjug.org
+    location: New Jersey, NJ 🇺🇸
+    date: Sep 16
+    blog: https://www.agilejava.eu/2026/09/18/garden-state-jug-2026/
+
+  - name: Philly JUG
+    url: https://www.meetup.com/phillyjug/
+    location: Philadelphia, PA 🇺🇸
+    date: Sep 15
+    blog: https://www.agilejava.eu/2026/09/17/philly-jug-2026/
+
+  - name: IntelliJ IDEA Conf
+    url: https://lp.jetbrains.com/intellij-idea-conf-2026/
+    location: online 🌐
+    date: Sep 8-9
+    blog: https://www.agilejava.eu/2026/09/12/intellij-idea-conf-2026/
+    
+  - name: JavaZone
+    url: https://2026.javazone.no
+    location: Lillestrøm 🇳🇴
+    date: Sep 2-3
+    blog: https://www.agilejava.eu/2026/09/11/javazone-2026/
+
+  - name: JCrete
+    url: https://www.jcrete.org
+    location: Kolymvari 🇬🇷
+    date: Jul 27-31
+    blog: https://www.agilejava.eu/2026/08/07/jcrete-2026/
+
+  - name: JConf Dominicana
+    url: https://jconfdominicana.org
+    location: Santiago 🇩🇴
+    date: Jul 17-18
+    blog: https://www.agilejava.eu/2026/07/24/jconf-dominicana-2026/
+
+  - name: JakartaOne Dominican Republic
+    url: https://jakartaone.jakarta.ee/jakartaone-dominican-republic-2026/
+    location: Santiago 🇩🇴
+    date: Jul 16
+    blog: https://www.agilejava.eu/2026/07/17/jakartaone-dominican-republic-2026/
+
+  - name: Code the continuum
+    url: https://ceisphere.eu/events/code-continuum
+    location: Cagliari 🇮🇹
+    date: Jun 31-Jul 1
+    blog: https://www.agilejava.eu/2026/07/08/code-the-continuum-2026/ 
+
+  - name: Cluj Innovation Days + SKILLAB
+    url: https://clujinnovationdays.com
+    location: Cluj 🇷🇴
+    date: May 28-31
+    blog: https://www.agilejava.eu/2026/06/11/cluj-innovation-days-2026/
+
+  - name: Javaforum Malmö
+    url: https://javaforum-malmo.github.io/events/#javaforum-malmö---augmenting-ai-with-the-power-of-jakarta-ee
+    location: Malmö 🇸🇪
+    date: May 20
+    blog: https://www.agilejava.eu/2026/05/28/javaforum-malmo-may-2026/
+
+  - name: GeeCON
+    url: https://2026.geecon.org
+    location: Kraków 🇵🇱
+    date: May 14-15
+    blog: https://www.agilejava.eu/2026/05/25/geecon-2026/
+
+  - name: JavaConnect KE
+    url: https://zenlipa.co.ke/events/js61T1
+    location: Nairobi 🇰🇪
+    date: May 9
+    blog: https://www.agilejava.eu/2026/05/13/javaconnect-ke-2026/
+
+  - name: University of York (Guest Lecture)
+    url: https://www.york.ac.uk
+    location: York 🇬🇧
+    date: May 5
+    blog: https://www.agilejava.eu/2026/05/12/university-of-york/
+
+  - name: ShiftAPPens
+    url: https://www.shiftappens.com
+    location: Coimbra 🇵🇹
+    date: May 1-3
+    blog: https://www.agilejava.eu/2026/05/11/shiftappens-2026/
+
+  - name: Open Community eXperience
+    url: https://www.ocxconf.org
+    location: Brussels 🇧🇪
+    date: Apr 20-23
+    blog: https://www.agilejava.eu/2026/04/28/open-community-experience-2026/
+
+  - name: Voxxed Days Amsterdam
+    url: https://amsterdam.voxxeddays.com
+    location: Amsterdam 🇳🇱
+    date: Apr 1-2
+    blog: https://www.agilejava.eu/2026/04/04/voxxed-days-amsterdam-2026/
+
+  - name: JavaOne
+    url: https://www.oracle.com/javaone
+    location: Redwood Shores, CA 🇺🇸
+    date: Mar 17-19
+    blog: https://www.agilejava.eu/2026/03/21/javaone-2026/
+   
+  - name: JavaLand
+    url: https://www.javaland.eu/en/home/
+    location: Rust 🇩🇪
+    date: Mar 10-12
+    blog: https://www.agilejava.eu/2026/03/12/javaland-2026/
+    
+  - name: Devnexus
+    url: https://devnexus.com/
+    location: Atlanta, GA 🇺🇸
+    date: Mar 4-6
+    blog: https://www.agilejava.eu/2026/03/11/devnexus-2026/
+    
+  - name: ConFoo
+    url: https://confoo.ca/en/2026
+    location: Montreal 🇨🇦
+    date: Feb 24-27
+    blog: https://www.agilejava.eu/2026/02/28/confoo-2026/
+    
+  - name: DeveloperWeek
+    url: https://www.developerweek.com/
+    location: San Jose, CA 🇺🇸
+    date: Feb 18-20
+    blog: https://www.agilejava.eu/2026/02/20/developerweek-2026/
+
+  - name: JakartaOne by Jozi-JUG
+    url: https://www.meetup.com/jozi-jug/events/312880317/
+    location: Johannesburg 🇿🇦
+    date: Feb 11
+    blog: https://www.agilejava.eu/2026/02/17/jakartaone-by-jozi-jug-2026/
+
+  - name: Jfokus
+    url: https://jfokus.se
+    location: Stockholm 🇸🇪
+    date: Feb 2-4
+    blog: https://www.agilejava.eu/2026/02/04/jfokus-2026/
+
+  - name: FOSDEM
+    url: https://fosdem.org/2026/
+    location: Brussels 🇧🇪
+    date: Jan 31-Feb 1
+    blog: https://www.agilejava.eu/2026/02/03/fosdem26/
+
+  - name: Valencia JUG
+    url: https://www.meetup.com/valenciajug/events/312774322/
+    location: Valencia 🇪🇸
+    date: Jan 20
+    blog: https://www.agilejava.eu/2026/01/21/valencia-jug-2026/
+
 - year: 2025
   conferences:
+
+  - name: Open Source Experience
+    url: https://www.opensource-experience.com/en/
+    location: Paris 🇫🇷
+    date: Dec 10-11
+    blog: https://www.agilejava.eu/2025/12/17/open-source-experience-2025/
+
+  - name: Paris JUG
+    url: https://www.parisjug.org/events/2025/12-09-jetty-enterprise-30y-innovation/
+    location: Paris 🇫🇷
+    date: Dec 9
+    blog: https://www.agilejava.eu/2025/12/16/paris-jug-2025/
 
   - name: JakartaOne Livestream
     url: https://jakartaone.org/2025/
     location: online 🌐
     date: Dec 2
-    upcoming: true
+    blog: https://www.agilejava.eu/2025/12/04/jakartaone-livestream-2025/
 
   - name: Devoxx Morocco
     url: https://devoxx.ma/
     location: Marrakech 🇲🇦
     date: Nov 12-14
-    upcoming: true
+    blog: https://www.agilejava.eu/2025/11/21/devoxx-morocco-2025/
 
-  - name: Universidade de Aveiro
-    url: 
+  - name: Aveiro Open Source Connect
+    url: https://www.it.pt/Events/Event/5703
     location: Aveiro 🇵🇹
     date: Nov 12
-    upcoming: true
+    blog: https://www.agilejava.eu/2025/11/20/aveiro-open-source-connect/
     
   - name: ChurConf
     url: https://churconf.com/
     location: Auckland 🇳🇿
     date: Nov 2
-    upcoming: true
+    blog: https://www.agilejava.eu/2025/11/03/churconf-2025
+
+  - name: "{code and compliance}"
+    url: https://www.eclipse-foundation.events/event/Code-and-compliance-Community-Day-2025/summary
+    location: Brussels 🇧🇪
+    date: Oct 22-23
+    blog: https://www.agilejava.eu/2025/10/23/code-and-compliance-2025/
 
   - name: JDD
     url: https://jdd.org.pl/
     location: Kraków 🇵🇱
     date: Oct 21-22
-    upcoming: true
+    blog: https://www.agilejava.eu/2025/10/22/jdd-2025/
 
   - name: JavaCro
     url: https://2025.javacro.hr/eng
     location: Rovinj 🇭🇷
     date: Oct 12-15
-    upcoming: true
+    blog: https://www.agilejava.eu/2025/10/16/javacro-2025/
 
   - name: JCON @ IBM TechXChange
     url: https://www.ibm.com/community/ibm-techxchange-conference/
     location: Orlando, FL 🇺🇸
     date: Oct 6-9
-    upcoming: true
+    blog: https://www.agilejava.eu/2025/10/10/ibm-techxchange-2025/
 
   - name: dev2next
     url: https://www.dev2next.com/
     location: Colorado Springs, CO 🇺🇸
     date: Sep 29-Oct 2
-    upcoming: true
+    blog: https://www.agilejava.eu/2025/10/06/dev2next-2025
 
   - name: Come To Code
     url: https://www.cometocode.it/index.html
@@ -100,7 +356,7 @@ years:
     date: Aug 4-8
     blog: https://www.agilejava.eu/2025/08/21/jcrete-2025/
 
-  - name: JConfDominica
+  - name: JConf Dominicana
     url: https://jconfdominicana.org/
     location: Santo Domingo 🇩🇴
     date: Jul 18-19
@@ -136,8 +392,8 @@ years:
     date: May 12-15
     blog: https://www.agilejava.eu/2025/05/16/jcon-europe-2025/
 
-  - name: Javaforum Malmø
-    url: https://foocafe.org/event/jvm-age-ai
+  - name: Javaforum Malmö
+    url: https://javaforum-malmo.github.io/events/#javaforum-malmö---jvm-in-the-age-of-ai
     location: Malmö 🇸🇪
     date: May 5
     blog: https://www.agilejava.eu/2025/05/07/javaforum-malmo-may-2025/
@@ -190,8 +446,8 @@ years:
     date: Feb 18
     blog: https://www.agilejava.eu/2025/02/19/madrid-jug-2025/
 
-  - name: Javaforum Malmø
-    url: https://foocafe.org/event/sound-scheduling-writing-linux-schedulers-java-ebpf
+  - name: Javaforum Malmö
+    url: https://javaforum-malmo.github.io/events/#javaforum-malmö---the-sound-of-scheduling-writing-linux-schedulers-in-java-with-ebpf
     location: Malmö 🇸🇪
     date: Jan 20
     blog: https://www.agilejava.eu/2025/01/21/javaforum-malmo-2025/
@@ -331,7 +587,7 @@ years:
     date: Jul 22-26
     blog: https://www.agilejava.eu/2024/08/03/jcrete-2024/
     
-  - name: JConfDominica
+  - name: JConf Dominicana
     url: https://jconfdominicana.org/
     location: Santiago de los Caballeros 🇩🇴
     date: Jul 19-20
@@ -409,8 +665,8 @@ years:
     date: Mar 19
     blog: https://www.agilejava.eu/2024/03/20/belgian-jug-2024/
 
-  - name: Javaforum Malmø
-    url: https://www.meetup.com/javaforum-malmo/
+  - name: Javaforum Malmö
+    url: https://javaforum-malmo.github.io/events/#javaforum-malmö---continuous-delivery-patterns-and-25-years-of-the-jcp
     location: Malmö 🇸🇪
     date: Feb 29
     blog: https://www.agilejava.eu/2024/03/01/javaforum-malmo-february-2024/
@@ -485,7 +741,7 @@ years:
     blog: https://www.agilejava.eu/2023/11/24/jcon-world-online-2023/
 
   - name: Javaforum Malmø
-    url: https://www.meetup.com/javaforum-malmo/
+    url: https://javaforum-malmo.github.io/events/#javaforum-malmö---war-games---java-vulnerabilities-and-why-you-should-care
     location: Malmö 🇸🇪
     date: Nov 22
     blog: https://www.agilejava.eu/2023/11/23/javaforum-malmo/
@@ -834,8 +1090,8 @@ years:
     location: Gothenburg 🇸🇪
     date: Nov 17
 
-  - name: Javaforum Malmø
-    url: https://www.meetup.com/javaforum-malmo/events/281222065/
+  - name: Javaforum Malmö
+    url: https://javaforum-malmo.github.io/events/#javaforum-malmö---promising-future-with-java-17-openjdk-and-the-cloud
     location: Malmö 🇸🇪
     date: Nov 16
     

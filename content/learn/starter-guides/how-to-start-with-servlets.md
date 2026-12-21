@@ -5,9 +5,14 @@ headline: "How to Start with Servlets Using Jakarta EE 10"
 description: >-
   This guide aims to walk you through the process of building a simple Servlet
   application using Jakarta Servlet.
-keywords: ['servlet', 'tutorial', 'guide', 'application', 'wildfly']
+guide_topics: ["servlets"]
 hide_page_title: true
 categories: ["Starter Guides"]
+related_specifications:
+  - name: "Jakarta Servlet"
+    href: "/specifications/servlet/"
+  - name: "Jakarta Contexts and Dependency Injection"
+    href: "/specifications/cdi/"
 ---
 
 This guide aims to walk you through the process of building a simple Servlet

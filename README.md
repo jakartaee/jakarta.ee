@@ -4,10 +4,6 @@ The [jakarta.ee](https://jakarta.ee) website is generated with [Hugo](https://go
 
 Jakarta EE is the future of cloud native Java. Jakarta EE open source software drives cloud native innovation, modernizes enterprise applications and protects investments in Java EE.
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/8d42015f-09c7-46b1-9f9c-419404d01f6d/deploy-status)](https://app.netlify.com/sites/jakartaee/deploys)
-
-This site is powered by [Netlify](https://www.netlify.com/).
-
 ## Getting Started
 
 Install dependencies, build assets and start a web server:
@@ -207,8 +203,8 @@ Have a bug or a feature request? Please search for existing and closed issues. I
 
 ## Trademarks
 
-* Jakarta® is a Trademark of the Eclipse Foundation, Inc.
-* Eclipse® is a Trademark of the Eclipse Foundation, Inc.
+* Jakarta® is a Trademark of the Eclipse Foundation AISBL.
+* Eclipse® is a Trademark of the Eclipse Foundation AISBL.
 ## Copyright and License
 
 Copyright 2019, 2025 the [Eclipse Foundation, Inc.](https://www.eclipse.org) and the [jakarta.ee authors](https://github.com/jakartaee/jakarta.ee/graphs/contributors). Code released under the [Eclipse Public License Version 2.0 (EPL-2.0)](https://github.com/jakartaee/jakarta.ee/blob/src/LICENSE).

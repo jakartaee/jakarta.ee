@@ -5,9 +5,20 @@ headline: "Jakarta RESTful Web Services Explained"
 description: >-
   Jakarta REST is the solution for development of building Representational
   State Transfer web services on the Jakarta EE Platform. 
-keywords: ["spec", "specification", "guide", "rest", "restful", "api", "web services", "http"]
+guide_topics: ["restful-web-services"]
 hide_page_title: true
 categories: ["Specification Guides"]
+related_specifications:
+  - name: "Jakarta RESTful Web Services"
+    href: "/specifications/restful-ws/"
+  - name: "Jakarta JSON Binding"
+    href: "/specifications/jsonb/"
+  - name: "Jakarta JSON Processing"
+    href: "/specifications/jsonp/"
+  - name: "Jakarta Contexts and Dependency Injection"
+    href: "/specifications/cdi/"
+  - name: "Jakarta Security"
+    href: "/specifications/security/"
 ---
 
 Jakarta REST is the solution for development of building Representational State
