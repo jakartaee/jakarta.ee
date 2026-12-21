@@ -16,12 +16,12 @@ The Specification Committee is responsible for implementing the ​[Jakarta EE S
 * Kenji Kazumura - Fujitsu, Takahiro Nagao - alternate
 * Emily Jiang - IBM, Tom Watson - alternate
 * Dmitry Kornilov - Oracle, Robert Patrick - alternate
-* Andrew Pielage (**chair**) - Payara
-* David Blevins - Tomitribe, Jean-Louis Monterio - alternate
+* Andrew Pielage (**chair**) - Payara (Azul)
+* David Blevins - Tomitribe, Jean-Louis Monteiro, Cesar Hernandez - alternates
 * Ivar Grimstad - PMC Representative
-* Arjan Tijms  - Omnifish OU - Elected Participant Member Representative
-* Werner Keil - Elected Committer Member Representative
-* Jun Qian - Primeton Information Technologies - Elected Enterprise Representative
+* Vacant - Elected Participant Member Representative
+* Nathan Rauh - Elected Committer Member Representative
 * Zhai Luchao - Shandong Cvicse Middleware Co. - Elected Enterprise Representative
+* Vacant - Elected Enterprise Representative
 
 {{< meeting-minutes-single "specification_committee" >}}

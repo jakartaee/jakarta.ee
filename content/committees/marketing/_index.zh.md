@@ -9,13 +9,11 @@ date: 2020-01-05T15:50:25-04:00
 
 ### 委员会成员
 
-* Kenji Kazumura - Fujitsu, Yuichi Kusano - alternate
-* Neil Patterson - IBM, Emily Jiang - alternate
 * Dmitry Kornilov - Oracle, Robert Patrick - alternate
+* Kenji Kazumura - Fujitsu, Takahiro Nagao - alternate
+* Neil Patterson - IBM, Emily Jiang - alternate
 * Dominika Tasarz (**chair**) - Payara, Stallone Anandan - alternate
 * Jonathan Gallimore - Tomitribe, Cesar Hernandez - alternate
-* Eric (QingYu) Meng - Primeton - Elected Enterprise Representative
-* Jadon Ortlepp - Omnifish OU - Participant Representative
 * Otavio Santana - Elected Committer Member Representative
 * Zhao Xin - Shandong Cvicse Middleware Co - Elected Enterprise Representative
 

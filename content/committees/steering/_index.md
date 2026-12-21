@@ -11,12 +11,11 @@ This committee owns the overall strategy and the high level, long term roadmap s
 
 * Dmitry Kornilov - Oracle, Robert Patrick - alternate
 * Kenji Kazumura - Fujitsu, Takahiro Nagao - alternate
-* Alasdair Nottingham - IBM, Emily Jiang - alternate
-* Dominika Tasarz - Payara, Steve Butler - alternate
+* Alasdair Nottingham - IBM
+* Dominika Tasarz - Azul / Payara, Steve Butler - alternate
 * David Blevins - Tomitribe, Cesar Hernandez - alternate
-* Ondro Mihaly - Omnifish OU - Elected Participant Member Representative
-* Vacant - Elected Committer Member Representative
-* Dr. Jun Qian - Primeton - Elected Enterprise Representative
+* Ondro Mihalyi - Omnifish OU - Elected Participant Member Representative
+* Emily Jiang - Elected Committer Member Representative
 * Zhao Xin - Shandong Cvicse Middleware Co - Elected Enterprise Representative
 
 {{< meeting-minutes-single "steering_committee" >}}
