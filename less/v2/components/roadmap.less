@@ -1,0 +1,73 @@
+.roadmap-visual {
+  margin: 30px 0 50px;
+
+  .roadmap-visual-scroll {
+    overflow-x: auto;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .roadmap-visual-hint {
+    display: none;
+  }
+
+  // Keep the text in the image legible on small screens by scrolling sideways.
+  @media (max-width: 1199px) {
+    img {
+      width: 1440px;
+      max-width: none;
+    }
+
+    .roadmap-visual-hint {
+      display: block;
+    }
+  }
+
+  figcaption {
+    margin-top: 10px;
+  }
+}
+
+.roadmap-theme {
+  margin-bottom: 40px;
+
+  .panel-heading {
+    padding: 15px 20px;
+  }
+
+  .panel-title {
+    margin: 0 0 5px;
+  }
+
+  .roadmap-tile-column,
+  .roadmap-tile-subtitle {
+    margin-bottom: 5px;
+  }
+
+  .roadmap-tile-summary {
+    margin-bottom: 0;
+  }
+
+  .roadmap-tile-toggle {
+    display: inline-block;
+    margin-top: 10px;
+
+    .fa-chevron-right,
+    &:not(.collapsed) .fa-chevron-down {
+      display: none;
+    }
+
+    &.collapsed .fa-chevron-right,
+    &:not(.collapsed) .fa-chevron-down {
+      display: inline-block;
+    }
+
+    &.collapsed .fa-chevron-down {
+      display: none;
+    }
+  }
+}

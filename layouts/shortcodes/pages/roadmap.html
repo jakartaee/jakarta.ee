@@ -1,0 +1,58 @@
+{{ $roadmap := .Site.Data.en.roadmap }}
+{{ $image := .Page.Resources.GetMatch "images/jakarta-ee-roadmap-2024-2028.png" }}
+
+{{ with $roadmap.intro }}
+  <div class="roadmap-intro">{{ $.Page.RenderString (dict "display" "block") . }}</div>
+{{ end }}
+
+<figure class="roadmap-visual">
+  <p class="roadmap-visual-hint">Swipe sideways to see the whole roadmap, or tap it to open the full image.</p>
+  <div class="roadmap-visual-scroll" tabindex="0" role="region" aria-label="Roadmap visual">
+    <a href="{{ $image.RelPermalink }}">
+    <img src="{{ $image.RelPermalink }}" width="{{ $image.Width }}" height="{{ $image.Height }}"
+      alt="{{ $roadmap.image_alt | default .Page.Title }}">
+    </a>
+  </div>
+  <figcaption>{{ $roadmap.footnote }}</figcaption>
+  <p class="roadmap-visual-link"><a href="{{ $image.RelPermalink }}">View the full-size roadmap</a></p>
+</figure>
+
+{{ range $theme := $roadmap.themes }}
+  <section class="roadmap-theme" aria-labelledby="{{ $theme.id }}">
+    <h2 id="{{ $theme.id }}">{{ $theme.name }}</h2>
+    {{ with $theme.intro }}{{ . | markdownify }}{{ end }}
+
+    <div class="panel-group">
+      {{ range sort $theme.tiles "year" }}
+        {{ $id := printf "%s-%v" $theme.id .year }}
+        <div class="panel panel-default panel-bordered">
+          <div class="panel-heading">
+            <p class="roadmap-tile-column">{{ .year }} – {{ index $roadmap.columns (printf "%v" .year) }}</p>
+            <h3 class="h4 panel-title">{{ .headline }}</h3>
+            <p class="roadmap-tile-subtitle"><strong>{{ .subtitle }}</strong></p>
+            <p class="roadmap-tile-summary">{{ .summary }}</p>
+            {{ if or .body .points }}
+              <a class="collapsed roadmap-tile-toggle" role="button" data-toggle="collapse" href="#{{ $id }}" aria-expanded="false" aria-controls="{{ $id }}">
+                Details<span class="sr-only"> about {{ .headline }}</span>
+                <i class="fa fa-chevron-right" aria-hidden="true"></i>
+                <i class="fa fa-chevron-down" aria-hidden="true"></i>
+              </a>
+            {{ end }}
+          </div>
+          {{ if or .body .points }}
+            <div id="{{ $id }}" class="panel-collapse collapse">
+              <div class="panel-body">
+                {{ with .body }}{{ $.Page.RenderString (dict "display" "block") . }}{{ end }}
+                {{ with .points }}
+                  <ul>
+                    {{ range . }}<li>{{ . | markdownify }}</li>{{ end }}
+                  </ul>
+                {{ end }}
+              </div>
+            </div>
+          {{ end }}
+        </div>
+      {{ end }}
+    </div>
+  </section>
+{{ end }}

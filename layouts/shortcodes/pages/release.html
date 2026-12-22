@@ -2,6 +2,21 @@
 {{ $allReleases := where .Site.Pages "Section" "release" }}
 {{ $newRelease := index (first 1 (where $allReleases "Params.under_development" "ne" true)) 0 }}
 <div class="row margin-top-60">
+    {{ with .Site.GetPage "/roadmap" }}
+        <div class="col-sm-24 card-container padding-bottom-0 padding-top-0">
+            <div class="card-panel bordered alternate panel panel-default match-height-item-by-row">
+                <div class="row">
+                    <div class="col-sm-24">
+                        <h2 class="big-text">{{ .Title }}</h2>
+                    </div>
+                </div>
+                <p>{{ .Description }}</p>
+                <ul class="list-inline margin-top-30 margin-bottom-0">
+                    <li><a class="btn btn-secondary card-panel-btn" href="{{ .RelPermalink }}"><i class="fa fa-map-o big" aria-hidden="true"></i> View the Jakarta EE roadmap</a></li>
+                </ul>
+            </div>
+        </div>
+    {{ end }}
     {{ range (where .Site.Pages "Section" "release") }}
         {{ range sort .Pages "Params.date" "desc" }}
             <div class="col-sm-24 card-container padding-bottom-0 padding-top-0">
