@@ -706,6 +706,9 @@ items:
       year: 2018
 
   specification_committee:
+    - url: specification_committee/minutes-specification-december-9-2026.pdf
+      title: 9 December 2026 (pdf)
+      year: 2026
     - url: specification_committee/minutes-specification-november-25-2026.pdf
       title: 25 November 2026 (pdf)
       year: 2026
