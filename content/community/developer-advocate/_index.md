@@ -13,10 +13,11 @@ layout: single
 ![Ivar Grimstad](https://github.com/ivargrimstad.png?size=90)
 
 **Ivar Grimstad - Jakarta EE Developer Advocate** \
-On this page, you can find some information about how to reach out to me, and where you can meet me at a conference near you.
+On this page, you can find information about how to reach out to me and where you can meet me at a conference near you.
 
 ## Social Media {#socials}
 
+- **[Speaker Bio](https://theguywiththeduketattoo.com)**
 - [Bluesky](https://bsky.app/profile/theguywiththeduketattoo.com)
 - [LinkedIn](https://www.linkedin.com/in/ivargrimstad/)
 - [Mastodon](https://mastodon.social/@ivar_grimstad)
@@ -32,8 +33,8 @@ Here is a list of past and future conferences where you will be able to meet me.
 My favorite part of every conference is the *hallway track*.
 Please come over and say hello. Don't be shy!
 
-The slides from my conference talks are posted either on [SpeakerDeck](https://speakerdeck.com/ivargrimstad) or [SlideShare](https://www.slideshare.net/ivargrimstad).
+From 2027, this page only contains conferences and events with talks related to Jakarta EE. [A complete list](https://theguywiththeduketattoo.com/conferences/) can be found at [https://theguywiththeduketattoo.com/conferences](https://theguywiththeduketattoo.com/conferences/). Slides from my talks are posted on [SpeakerDeck](https://speakerdeck.com/ivargrimstad).
 
 {{< conferences/list >}}
 
-[Prior Talks](https://www.agilejava.eu/about/speaker-bio/)
+[Complete List](https://theguywiththeduketattoo.com/conferences/)
