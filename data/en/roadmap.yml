@@ -1,0 +1,218 @@
+# Copy for /roadmap/, from the approved website content document (roadmap image v15).
+# intro, body and points accept Markdown.
+intro: |-
+  The Jakarta EE High-Level Roadmap shows where the platform is heading across four themes: AI Integration, Cloud Native, Developer Experience and Ecosystem Growth. It was developed by the Jakarta EE Steering Committee and Marketing Committee.
+
+  Jakarta EE has clear leadership and a strategic plan, and this roadmap makes that visible.
+
+  EE 12 is in development through 2026, with its releases planned for 2027: the Core Profile first, followed by the Web Profile and Platform. EE 13 follows the two-year release cadence, currently targeting 2028.
+image_alt: "Jakarta EE High-Level Roadmap 2024–2028. A grid of four themes (AI Integration, Cloud Native, Developer Experience, Ecosystem Growth) across four columns: 2024 EE 11 released, 2026 EE 12 in development, 2027 EE 12 releases, and 2028 EE 13. Full text for every tile is available on this page."
+footnote: "High-level roadmap, subject to change."
+columns:
+  "2024": "EE 11 released"
+  "2026": "EE 12 in development"
+  "2027": "EE 12 releases"
+  "2028": "EE 13"
+themes:
+  - id: ai-integration
+    name: "AI Integration"
+    intro: "Jakarta EE's AI story spans what is possible today with existing libraries, the AI-ready data foundations being built in EE 12, and the Agentic AI specification, a standalone specification developed and released on its own cadence that is a candidate for future platform inclusion. It directly addresses the question of whether Jakarta EE is relevant in an AI-first enterprise landscape."
+    tiles:
+      - year: 2024
+        headline: "AI integration today"
+        subtitle: "via LangChain4j CDI & similar libraries"
+        summary: "Jakarta EE applications can use AI today, through existing libraries that fit naturally into the programming model."
+        body: |-
+          Jakarta EE 11 is already capable of AI integration in enterprise systems. Developers do not need to wait for future releases: AI-powered applications can be built today using existing libraries that integrate naturally with the Jakarta EE programming model.
+
+          The most prominent example is LangChain4j CDI, which brings large language model capabilities into CDI-based Jakarta EE applications. Other libraries, and implementations from Jakarta EE runtime providers, offer similar functionality.
+
+          Jakarta EE is not starting its AI journey in 2026 or 2028: it is already AI-capable today. EE 12 builds on this foundation with AI-ready data foundations, while the Agentic AI specification develops on its own cadence.
+        points:
+          - "Jakarta EE 11 applications can integrate with AI models today via LangChain4j CDI and similar libraries."
+          - "Jakarta EE runtime vendors provide AI integration capabilities in their implementations."
+          - "No migration needed: existing CDI-based applications can adopt AI capabilities incrementally."
+      - year: 2026
+        headline: "AI-ready data foundations"
+        subtitle: "NoSQL & vector data in EE 12"
+        summary: "EE 12 builds the data foundations that AI applications depend on."
+        body: |-
+          Jakarta EE 12 lays the data foundations that AI applications require. Jakarta NoSQL and enhancements to Jakarta Data provide ways to work with unstructured data sources and vector stores, the kinds of data that AI and machine learning workloads depend on.
+
+          Modern AI applications, particularly those using retrieval-augmented generation (RAG), semantic search and embedding-based workflows, need access to unstructured and semi-structured data at scale. Jakarta NoSQL provides a standardised API for document, key-value, column-family, graph, time-series and vector databases, while Jakarta Data enhancements simplify the repository pattern for these use cases.
+
+          Together with Jakarta Persistence and Jakarta Query, these specifications put Jakarta EE at the centre of the “Data age”.
+
+          [Jakarta EE 12 Milestone 2: Advent of the Data Age along with Consistency and Configuration](https://www.infoq.com/articles/jakartaee-12-milestone-2/)
+        points:
+          - "Jakarta NoSQL brings standardised access to unstructured data sources, essential for AI workloads."
+          - "Jakarta Data enhancements simplify data access patterns for AI-integrated applications."
+          - "Vector databases enable semantic search for large language models and AI patterns such as retrieval-augmented generation (RAG)."
+          - "Four data specifications (Persistence, NoSQL, Data and Query) expand what Jakarta EE can do for data-centric and AI-integrated applications."
+      - year: 2027
+        headline: "Agentic AI: standalone spec"
+        subtitle: "Developed and released on its own cadence"
+        summary: "The Agentic AI specification is standalone: developed and released on its own cadence, separately from EE 12."
+        body: |-
+          The Agentic AI specification is a standalone specification. It is developed and released on its own cadence, separately from the EE 12 releases.
+
+          Agentic AI is a new and fast-moving area, and the specification is still maturing. Being standalone gives the project the freedom to experiment and to grow its community in the directions that make sense, without being tied to the platform release schedule. Like every Jakarta EE specification, it releases on its own schedule.
+
+          Whether it joins the platform is a later question, decided by the platform project (see 2028).
+        points:
+          - "Agentic AI is a standalone specification. It is not part of EE 12 and is not connected to the EE 12 releases."
+          - "It is developed and released on its own cadence, like every Jakarta EE specification."
+          - "The specification is still maturing, and the project is free to evolve the API as the field develops."
+      - year: 2028
+        headline: "Agentic AI: candidate for platform inclusion"
+        subtitle: "Platform project decides at each major release"
+        summary: "Agentic AI remains standalone and is always a candidate; the platform project decides at each major release."
+        body: |-
+          Agentic AI is a standalone specification, and it remains one. It is always a candidate for inclusion in the Jakarta EE platform; the platform project decides, at each major platform release, which specifications are ready to be included.
+
+          None of this affects the Agentic AI project: it continues to release on its own cadence, as every specification does. The platform project picks whatever is ready when it makes its decision, and any inclusion would need to be voted on through the platform project's normal process.
+
+          Being mentioned on the roadmap gives no specification special treatment. Agentic AI appears because it fits the AI narrative and shows that Jakarta EE is engaging with the field; it is not a commitment to include it in EE 13.
+        points:
+          - "Agentic AI is a standalone specification and releases on its own cadence."
+          - "It is always a candidate for platform inclusion; the platform project decides at each major release which specifications are ready."
+          - "Appearing on the roadmap does not give any specification special treatment."
+          - "EE 13 follows the two-year release cadence confirmed by the Steering Committee, currently targeting 2028. This is a high-level roadmap, so timelines may change."
+
+  - id: cloud-native
+    name: "Cloud Native"
+    intro: "The Cloud Native theme covers Jakarta EE's ongoing alignment with modern deployment environments (containers, Kubernetes and cloud platforms), as well as performance, security and Java release alignment. Security sits within this theme, covering supply chain trust and EU Cyber Resilience Act (CRA) compliance."
+    tiles:
+      - year: 2024
+        headline: "Java 21 support"
+        subtitle: "Virtual threads, modern records"
+        summary: "Jakarta EE 11 requires Java 17 or higher and supports Java 21, including virtual threads and records."
+        body: "Jakarta EE 11 requires Java 17 or higher and is also supported on Java 21. On Java 21, applications can take advantage of virtual threads (supported through Jakarta Concurrency), records and other modern Java language features, improving developer productivity and application performance."
+        points:
+          - "Jakarta EE 11 requires Java 17 or higher and supports Java 21, so developers can adopt modern Java features at their own pace."
+          - "Virtual threads, available on Java 21 through Jakarta Concurrency, enable high-throughput, low-latency applications without complex async programming models."
+          - "Modern Java language features such as records are available to Jakarta EE applications running on Java 21."
+      - year: 2026
+        headline: "Hardened by design"
+        subtitle: "Supply chain trust, EU CRA alignment"
+        summary: "Jakarta EE is working to help, not hinder, enterprise supply chain security and EU CRA compliance."
+        body: |-
+          Jakarta EE 12 addresses the growing enterprise requirement for software supply chain security and regulatory compliance. The EU Cyber Resilience Act (CRA), which comes into force in stages through 2027, places new obligations on software vendors, and Jakarta EE is actively working to ensure the platform helps, not hinders, compliance.
+
+          Supply chain security has become a top-of-mind concern for enterprise architects following a series of high-profile software supply chain incidents. Jakarta EE's approach is to treat security hardening as a foundational requirement rather than an afterthought.
+
+          The EU CRA introduces mandatory security requirements for products with digital elements sold in the EU. Jakarta EE's work in this area addresses three questions: to what extent Jakarta EE can be considered trustworthy within the software supply chain; how it complies with the CRA; and whether using Jakarta EE makes compliance easier for users.
+        points:
+          - "Jakarta EE is actively addressing EU CRA compliance, which matters to enterprise customers in Europe and beyond."
+          - "Software supply chain trust is treated as a foundational concern, not an afterthought."
+          - "One example of CRA compliance is the provision of a software bill of materials (SBOM)."
+      - year: 2027
+        headline: "EE 12 on Java 25"
+        subtitle: "Cloud-ready, consistent and configurable"
+        summary: "EE 12 requires Java 21 or higher and is tested on Java 25, with a focus on consistency and configuration."
+        body: "Jakarta EE 12 requires Java 21 or higher and is tested on Java 25 (released September 2025), which is the target for runtime support. The release focuses on consistency across specifications and on configuration, helping applications run well in cloud environments."
+        points:
+          - "Jakarta EE 12 requires Java 21 or higher and is tested on Java 25, already released and giving vendors a stable target."
+          - "Consistency across specifications and improved configuration are the focus of the EE 12 cycle."
+      - year: 2028
+        headline: "Looking to Java 29"
+        subtitle: "On the horizon, expected September 2027"
+        summary: "Java 29 is expected in September 2027 and is the natural alignment target for EE 13."
+        body: "Java 29 is expected in September 2027, making it the natural alignment target for Jakarta EE 13. (Oracle designates it a long-term-support release; LTS designations vary by vendor.) As the platform plans its 2028 release, Java 29 brings the next wave of language and runtime improvements that the enterprise Java ecosystem will standardise on."
+        points:
+          - "Java 29 is expected in September 2027, and EE 13 planning will align with this release."
+          - "Continued cloud-native work across the platform, building on EE 12."
+          - "Tracking Java 29 features as they are finalised."
+
+  - id: developer-experience
+    name: "Developer Experience"
+    intro: "Developer Experience covers everything that affects how quickly and confidently a developer can go from first encounter with Jakarta EE to a running, production-ready application. This includes tooling, documentation, the Jakarta Starter, the Jakarta Tutorial, and the API design choices that reduce boilerplate and learning curve."
+    tiles:
+      - year: 2024
+        headline: "Simpler by default"
+        subtitle: "CDI-centric design, Starter & Tutorial"
+        summary: "CDI-centric design, the Jakarta Starter and an updated Tutorial make Jakarta EE simpler to learn and use."
+        body: "Jakarta EE 11 continues the CDI-centric design direction that has been a theme across recent releases. By making CDI the default programming model and reducing the prominence of legacy APIs, the platform becomes simpler to learn and simpler to use correctly."
+        points:
+          - "CDI-centric design reduces the “which API do I use?” confusion for new developers."
+          - "The Jakarta Starter is a web-based project generation tool: go to [start.jakarta.ee](https://start.jakarta.ee) to generate a project in seconds."
+          - "The Jakarta Tutorial has been updated for EE 11, a comprehensive, open-source learning resource."
+      - year: 2026
+        headline: "Smoother onboarding"
+        subtitle: "Better tooling, clearer documentation"
+        summary: "Continued investment in tooling and documentation to shorten the path from first try to running application."
+        body: "EE 12 brings continued investment in the tooling and documentation that make the first-developer experience smoother. The goal is to reduce the time between “I want to try Jakarta EE” and “I have a running application”, and to make that experience feel modern and well supported."
+        points:
+          - "Tooling improvements across major IDEs: IntelliJ, VS Code and Eclipse."
+          - "Documentation continues to improve, with clearer getting-started guides and more up-to-date examples."
+          - "Jakarta Starter and Tutorial updated for EE 12 scope."
+          - "Ongoing work on Jakarta Starter templates aims to streamline project bootstrapping."
+      - year: 2027
+        headline: "EE 12: simplified APIs"
+        subtitle: "Less boilerplate, faster time-to-first-app"
+        summary: "The EE 12 releases continue the API simplification work: cleaner, more consistent APIs with less boilerplate."
+        body: "The EE 12 releases continue the API simplification work that has been a running theme across EE 9 through EE 12. The result is a platform that aims to require less boilerplate, have fewer legacy escape hatches, and be more approachable for developers coming from modern frameworks."
+        points:
+          - "The API surface is cleaner and more consistent across the EE 12 releases."
+          - "Reduced boilerplate: more can be done with less configuration and fewer annotations."
+          - "Shorter time-to-first-app is a key goal for developer adoption."
+          - "Simplification work in specifications such as Jakarta Data, CDI and Jakarta REST aims to reduce ceremony."
+      - year: 2028
+        headline: "From zero to running, faster"
+        subtitle: "Shorter setup, shorter learning curve"
+        summary: "By EE 13, the combined effect of simpler design, tooling, documentation and APIs should make getting started faster."
+        body: "By EE 13, the cumulative effect of CDI-centric design, tooling improvements, documentation investment and API simplification should deliver a better first-developer experience, one that stands confidently alongside any modern enterprise Java framework."
+        points:
+          - "The getting-started experience is a deliberate focus across the EE 12 and EE 13 release cycles."
+          - "Jakarta EE aims to be the easiest enterprise Java standard to adopt, not just the most comprehensive."
+
+  - id: ecosystem-growth
+    name: "Ecosystem Growth"
+    intro: "Ecosystem Growth covers everything beyond the specifications themselves: the libraries, frameworks, runtimes and complementary technologies that make Jakarta EE valuable in practice. Highlighting this ecosystem is as important as communicating the specification pipeline."
+    tiles:
+      - year: 2024
+        headline: "A thriving ecosystem"
+        subtitle: "Extensions and libraries, available now"
+        summary: "Libraries, frameworks, extensions and vendor implementations make Jakarta EE more capable than the specifications alone."
+        body: |-
+          Jakarta EE's ecosystem extends well beyond its specifications. A rich set of libraries, frameworks and extensions, from major vendors and the open-source community, makes Jakarta EE applications more capable today than the specifications alone would suggest.
+
+          Examples include LangChain4j CDI for AI integration, MicroProfile for cloud-native microservices patterns, OmniFaces for JSF utilities, and a growing set of observability and monitoring integrations. Runtime vendors, including Payara, Open Liberty, WildFly, GlassFish and TomEE, each provide additional capabilities on top of the platform standard.
+
+          A landscape-style presentation of the ecosystem, similar to the CNCF landscape, could help Jakarta EE communicate its maturity and breadth. This is a longer-term idea worth tracking.
+        points:
+          - "The ecosystem is broader than the specifications: libraries, extensions and vendor implementations add significant capability."
+          - "MicroProfile continues to complement Jakarta EE for cloud-native microservices patterns."
+          - "Runtime vendors provide AI integration capabilities today, ahead of platform-level specifications."
+      - year: 2026
+        headline: "Built to interoperate"
+        subtitle: "MicroProfile, frameworks & standards"
+        summary: "Jakarta EE is designed to work with MicroProfile, CDI-compatible frameworks, cloud platforms and the wider Java ecosystem."
+        body: "Jakarta EE is designed to interoperate with MicroProfile, with CDI-compatible frameworks, with cloud platforms and with the broader Java ecosystem. EE 12 continues to strengthen these interoperability points."
+        points:
+          - "MicroProfile and Jakarta EE alignment continues: complementary, not competing."
+          - "CDI as a shared foundation enables framework interoperability across the ecosystem."
+      - year: 2027
+        headline: "EE 12: broader reach"
+        subtitle: "Wider adoption across the Java ecosystem"
+        summary: "The EE 12 releases, with modern Java, simplified APIs and AI-ready data foundations, are relevant to a wider range of projects."
+        body: "The EE 12 releases, with all profiles complete and tested on Java 25, position Jakarta EE to reach a broader developer audience. The combination of modern Java, simplified APIs and AI-ready data foundations makes EE 12 relevant to a wider range of enterprise Java projects."
+        points:
+          - "The EE 12 releases broaden the addressable developer audience: more use cases, more contexts."
+          - "The public roadmap itself supports growth: external stakeholders now have an authoritative reference."
+          - "Anyone evaluating Jakarta EE now has a concrete, versioned roadmap to evaluate against."
+      - year: 2028
+        headline: "A connected platform"
+        subtitle: "Native integration across cloud & AI tooling"
+        summary: "By EE 13, Jakarta EE aims to be naturally connected to the cloud and AI tooling landscape."
+        body: |-
+          By EE 13, Jakarta EE aims to be natively connected to the cloud and AI tooling landscape, not through vendor-specific extensions but through standardised platform capabilities that work across runtimes and clouds.
+
+          This means Jakarta EE applications should be able to deploy to major cloud platforms with minimal friction, integrate with AI services through the ecosystem's libraries and, where adopted, the standalone Agentic AI specification, and connect to the observability and operations tooling that enterprises depend on.
+
+          The longer-term vision is Jakarta EE as not just a specification but a connected platform, with a visible, navigable ecosystem.
+        points:
+          - "EE 13 targets native integration across major cloud platforms and AI tooling."
+          - "Standardised APIs reduce vendor lock-in for cloud deployment, while AI integration continues through ecosystem libraries and the standalone Agentic AI specification."
+          - "Longer-term: a landscape-style ecosystem map to visualise and communicate the full Jakarta EE ecosystem."
+          - "Work on portable cloud configuration and telemetry integration aims to support vendor-neutral deployments across enterprise cloud environments."
